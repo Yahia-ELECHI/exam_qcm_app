@@ -1,0 +1,1553 @@
+[2025-12-03 11:26:46.089141] ========== DÉBUT DU PARSING ==========
+[2025-12-03 11:26:46.100458] 📝 Answer found: "B"
+[2025-12-03 11:26:46.106678] 🔍 Parsing answer: "B"
+[2025-12-03 11:26:46.114799]    Cleaned: "B"
+[2025-12-03 11:26:46.123865]    Letters after split: [B]
+[2025-12-03 11:26:46.134940]    Processing letter: "B"
+[2025-12-03 11:26:46.143668]    Letter "B" -> index 1
+[2025-12-03 11:26:46.154203]    ✓ Added index 1
+[2025-12-03 11:26:46.165047]    Final indices: [1]
+[2025-12-03 11:26:46.174868] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:46.186647]    Text: Refer to the exhibit. Calls to Cisco Unity Connect...
+[2025-12-03 11:26:46.197539]    Options count: 4
+[2025-12-03 11:26:46.207358]    Answer string: "B"
+[2025-12-03 11:26:46.218013]    Parsed indices: [1]
+[2025-12-03 11:26:46.226375]    Is multiple choice: false
+[2025-12-03 11:26:46.238001] ✅ Question finalized with explanation
+[2025-12-03 11:26:46.248659] 📝 Answer found: "A, C"
+[2025-12-03 11:26:46.259451] 🔍 Parsing answer: "A, C"
+[2025-12-03 11:26:46.269822]    Cleaned: "A,C"
+[2025-12-03 11:26:46.283103]    Letters after split: [A, C]
+[2025-12-03 11:26:46.296224]    Processing letter: "A"
+[2025-12-03 11:26:46.309705]    Letter "A" -> index 0
+[2025-12-03 11:26:46.324680]    ✓ Added index 0
+[2025-12-03 11:26:46.337950]    Processing letter: "C"
+[2025-12-03 11:26:46.350421]    Letter "C" -> index 2
+[2025-12-03 11:26:46.362942]    ✓ Added index 2
+[2025-12-03 11:26:46.374903]    Final indices: [0, 2]
+[2025-12-03 11:26:46.386350] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:46.397780]    Text: Endpoint A is attempting to call endpoint B. Endpo...
+[2025-12-03 11:26:46.409772]    Options count: 5
+[2025-12-03 11:26:46.421091]    Answer string: "A, C"
+[2025-12-03 11:26:46.433607]    Parsed indices: [0, 2]
+[2025-12-03 11:26:46.445533]    Is multiple choice: true
+[2025-12-03 11:26:46.459149] ✅ Question finalized with explanation
+[2025-12-03 11:26:46.469376] 📝 Answer found: "C"
+[2025-12-03 11:26:46.481663] 🔍 Parsing answer: "C"
+[2025-12-03 11:26:46.491256]    Cleaned: "C"
+[2025-12-03 11:26:46.503069]    Letters after split: [C]
+[2025-12-03 11:26:46.514637]    Processing letter: "C"
+[2025-12-03 11:26:46.526003]    Letter "C" -> index 2
+[2025-12-03 11:26:46.537679]    ✓ Added index 2
+[2025-12-03 11:26:46.548845]    Final indices: [2]
+[2025-12-03 11:26:46.561146] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:46.574762]    Text: Refer to the exhibit. An administrator configured ...
+[2025-12-03 11:26:46.589345]    Options count: 4
+[2025-12-03 11:26:46.602363]    Answer string: "C"
+[2025-12-03 11:26:46.617394]    Parsed indices: [2]
+[2025-12-03 11:26:46.633627]    Is multiple choice: false
+[2025-12-03 11:26:46.646409] ✅ Question finalized with explanation
+[2025-12-03 11:26:46.659753] 📝 Answer found: "A"
+[2025-12-03 11:26:46.673277] 🔍 Parsing answer: "A"
+[2025-12-03 11:26:46.687579]    Cleaned: "A"
+[2025-12-03 11:26:46.701353]    Letters after split: [A]
+[2025-12-03 11:26:46.716951]    Processing letter: "A"
+[2025-12-03 11:26:46.729720]    Letter "A" -> index 0
+[2025-12-03 11:26:46.744082]    ✓ Added index 0
+[2025-12-03 11:26:46.757423]    Final indices: [0]
+[2025-12-03 11:26:46.771541] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:46.786171]    Text: Which DSCP value is used when an administrator con...
+[2025-12-03 11:26:46.801774]    Options count: 4
+[2025-12-03 11:26:46.816189]    Answer string: "A"
+[2025-12-03 11:26:46.842636]    Parsed indices: [0]
+[2025-12-03 11:26:46.854113]    Is multiple choice: false
+[2025-12-03 11:26:46.867401] ✅ Question finalized with explanation
+[2025-12-03 11:26:46.879586] 📝 Answer found: "D"
+[2025-12-03 11:26:46.892317] 🔍 Parsing answer: "D"
+[2025-12-03 11:26:46.907314]    Cleaned: "D"
+[2025-12-03 11:26:46.923888]    Letters after split: [D]
+[2025-12-03 11:26:46.940723]    Processing letter: "D"
+[2025-12-03 11:26:46.956321]    Letter "D" -> index 3
+[2025-12-03 11:26:46.970227]    ✓ Added index 3
+[2025-12-03 11:26:46.985043]    Final indices: [3]
+[2025-12-03 11:26:47.001479] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:47.019831]    Text: An administrator is configuring LDAP for Cisco UCM...
+[2025-12-03 11:26:47.036240]    Options count: 4
+[2025-12-03 11:26:47.052223]    Answer string: "D"
+[2025-12-03 11:26:47.071150]    Parsed indices: [3]
+[2025-12-03 11:26:47.093918]    Is multiple choice: false
+[2025-12-03 11:26:47.112133] ✅ Question finalized with explanation
+[2025-12-03 11:26:47.126560] 📝 Answer found: "A, E"
+[2025-12-03 11:26:47.145777] 🔍 Parsing answer: "A, E"
+[2025-12-03 11:26:47.161660]    Cleaned: "A,E"
+[2025-12-03 11:26:47.177866]    Letters after split: [A, E]
+[2025-12-03 11:26:47.192556]    Processing letter: "A"
+[2025-12-03 11:26:47.207196]    Letter "A" -> index 0
+[2025-12-03 11:26:47.221406]    ✓ Added index 0
+[2025-12-03 11:26:47.236156]    Processing letter: "E"
+[2025-12-03 11:26:47.252929]    Letter "E" -> index 4
+[2025-12-03 11:26:47.291451]    ✓ Added index 4
+[2025-12-03 11:26:47.304338]    Final indices: [0, 4]
+[2025-12-03 11:26:47.317123] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:47.330397]    Text: To provide high-quality voice and take advantage o...
+[2025-12-03 11:26:47.342284]    Options count: 5
+[2025-12-03 11:26:47.357427]    Answer string: "A, E"
+[2025-12-03 11:26:47.369639]    Parsed indices: [0, 4]
+[2025-12-03 11:26:47.383916]    Is multiple choice: true
+[2025-12-03 11:26:47.398179] ✅ Question finalized with explanation
+[2025-12-03 11:26:47.410949] 📝 Answer found: "D"
+[2025-12-03 11:26:47.424076] 🔍 Parsing answer: "D"
+[2025-12-03 11:26:47.437530]    Cleaned: "D"
+[2025-12-03 11:26:47.451713]    Letters after split: [D]
+[2025-12-03 11:26:47.467614]    Processing letter: "D"
+[2025-12-03 11:26:47.482785]    Letter "D" -> index 3
+[2025-12-03 11:26:47.497528]    ✓ Added index 3
+[2025-12-03 11:26:47.511207]    Final indices: [3]
+[2025-12-03 11:26:47.526224] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:47.537527]    Text: Refer to the exhibit. An administrator deploys Mob...
+[2025-12-03 11:26:47.550513]    Options count: 4
+[2025-12-03 11:26:47.561201]    Answer string: "D"
+[2025-12-03 11:26:47.576233]    Parsed indices: [3]
+[2025-12-03 11:26:47.589511]    Is multiple choice: false
+[2025-12-03 11:26:47.603104] ✅ Question finalized with explanation
+[2025-12-03 11:26:47.615454] 📝 Answer found: "B"
+[2025-12-03 11:26:47.626501] 🔍 Parsing answer: "B"
+[2025-12-03 11:26:47.640554]    Cleaned: "B"
+[2025-12-03 11:26:47.653170]    Letters after split: [B]
+[2025-12-03 11:26:47.666476]    Processing letter: "B"
+[2025-12-03 11:26:47.678164]    Letter "B" -> index 1
+[2025-12-03 11:26:47.693485]    ✓ Added index 1
+[2025-12-03 11:26:47.706087]    Final indices: [1]
+[2025-12-03 11:26:47.721371] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:47.732469]    Text: An administrator must manipulate a number when a s...
+[2025-12-03 11:26:47.744724]    Options count: 4
+[2025-12-03 11:26:47.756102]    Answer string: "B"
+[2025-12-03 11:26:47.768082]    Parsed indices: [1]
+[2025-12-03 11:26:47.778873]    Is multiple choice: false
+[2025-12-03 11:26:47.791760] ✅ Question finalized with explanation
+[2025-12-03 11:26:47.809742] 📝 Answer found: ""
+[2025-12-03 11:26:47.819841] 📝 Answer found: "B"
+[2025-12-03 11:26:47.831913] 🔍 Parsing answer: "B"
+[2025-12-03 11:26:47.843955]    Cleaned: "B"
+[2025-12-03 11:26:47.857544]    Letters after split: [B]
+[2025-12-03 11:26:47.868721]    Processing letter: "B"
+[2025-12-03 11:26:47.880802]    Letter "B" -> index 1
+[2025-12-03 11:26:47.893953]    ✓ Added index 1
+[2025-12-03 11:26:47.907141]    Final indices: [1]
+[2025-12-03 11:26:47.920028] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:47.934650]    Text: Which capability does Cisco Expressway provide in ...
+[2025-12-03 11:26:47.947552]    Options count: 4
+[2025-12-03 11:26:47.964434]    Answer string: "B"
+[2025-12-03 11:26:47.978921]    Parsed indices: [1]
+[2025-12-03 11:26:47.990921]    Is multiple choice: false
+[2025-12-03 11:26:48.002878] ✅ Question finalized with explanation
+[2025-12-03 11:26:48.014935] 📝 Answer found: "D"
+[2025-12-03 11:26:48.027982] 🔍 Parsing answer: "D"
+[2025-12-03 11:26:48.041024]    Cleaned: "D"
+[2025-12-03 11:26:48.054263]    Letters after split: [D]
+[2025-12-03 11:26:48.069821]    Processing letter: "D"
+[2025-12-03 11:26:48.086661]    Letter "D" -> index 3
+[2025-12-03 11:26:48.103135]    ✓ Added index 3
+[2025-12-03 11:26:48.118600]    Final indices: [3]
+[2025-12-03 11:26:48.134973] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:48.150333]    Text: A user dials 9011841234567 to reach Vietnam. Which...
+[2025-12-03 11:26:48.167826]    Options count: 4
+[2025-12-03 11:26:48.181723]    Answer string: "D"
+[2025-12-03 11:26:48.195554]    Parsed indices: [3]
+[2025-12-03 11:26:48.210019]    Is multiple choice: false
+[2025-12-03 11:26:48.228263] ✅ Question finalized with explanation
+[2025-12-03 11:26:48.237885] 📝 Answer found: "C, E"
+[2025-12-03 11:26:48.256596] 🔍 Parsing answer: "C, E"
+[2025-12-03 11:26:48.270111]    Cleaned: "C,E"
+[2025-12-03 11:26:48.284827]    Letters after split: [C, E]
+[2025-12-03 11:26:48.301461]    Processing letter: "C"
+[2025-12-03 11:26:48.317404]    Letter "C" -> index 2
+[2025-12-03 11:26:48.331791]    ✓ Added index 2
+[2025-12-03 11:26:48.361584]    Processing letter: "E"
+[2025-12-03 11:26:48.372905]    Letter "E" -> index 4
+[2025-12-03 11:26:48.387984]    ✓ Added index 4
+[2025-12-03 11:26:48.400102]    Final indices: [2, 4]
+[2025-12-03 11:26:48.414373] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:48.429183]    Text: Which two steps are required for bulk configuratio...
+[2025-12-03 11:26:48.444036]    Options count: 5
+[2025-12-03 11:26:48.461652]    Answer string: "C, E"
+[2025-12-03 11:26:48.478795]    Parsed indices: [2, 4]
+[2025-12-03 11:26:48.494001]    Is multiple choice: true
+[2025-12-03 11:26:48.511505] ✅ Question finalized with explanation
+[2025-12-03 11:26:48.528115] 📝 Answer found: "B, C"
+[2025-12-03 11:26:48.543766] 🔍 Parsing answer: "B, C"
+[2025-12-03 11:26:48.559578]    Cleaned: "B,C"
+[2025-12-03 11:26:48.574995]    Letters after split: [B, C]
+[2025-12-03 11:26:48.611064]    Processing letter: "B"
+[2025-12-03 11:26:48.629126]    Letter "B" -> index 1
+[2025-12-03 11:26:48.651400]    ✓ Added index 1
+[2025-12-03 11:26:48.687880]    Processing letter: "C"
+[2025-12-03 11:26:48.700568]    Letter "C" -> index 2
+[2025-12-03 11:26:48.736313]    ✓ Added index 2
+[2025-12-03 11:26:48.769720]    Final indices: [1, 2]
+[2025-12-03 11:26:48.781871] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:48.814773]    Text: User A calls user B. The call gets connected, but ...
+[2025-12-03 11:26:48.830539]    Options count: 5
+[2025-12-03 11:26:48.863734]    Answer string: "B, C"
+[2025-12-03 11:26:48.876484]    Parsed indices: [1, 2]
+[2025-12-03 11:26:48.890832]    Is multiple choice: true
+[2025-12-03 11:26:48.903014] ✅ Question finalized with explanation
+[2025-12-03 11:26:48.918795] 📝 Answer found: "D"
+[2025-12-03 11:26:48.958438] 🔍 Parsing answer: "D"
+[2025-12-03 11:26:48.974685]    Cleaned: "D"
+[2025-12-03 11:26:48.986493]    Letters after split: [D]
+[2025-12-03 11:26:48.999614]    Processing letter: "D"
+[2025-12-03 11:26:49.009634]    Letter "D" -> index 3
+[2025-12-03 11:26:49.026245]    ✓ Added index 3
+[2025-12-03 11:26:49.039231]    Final indices: [3]
+[2025-12-03 11:26:49.056262] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:49.080451]    Text: An administrator is in the process of moving Cisco...
+[2025-12-03 11:26:49.106646]    Options count: 4
+[2025-12-03 11:26:49.128337]    Answer string: "D"
+[2025-12-03 11:26:49.145660]    Parsed indices: [3]
+[2025-12-03 11:26:49.161524]    Is multiple choice: false
+[2025-12-03 11:26:49.176939] ✅ Question finalized with explanation
+[2025-12-03 11:26:49.187844] 📝 Answer found: "A"
+[2025-12-03 11:26:49.200152] 🔍 Parsing answer: "A"
+[2025-12-03 11:26:49.211101]    Cleaned: "A"
+[2025-12-03 11:26:49.223167]    Letters after split: [A]
+[2025-12-03 11:26:49.234703]    Processing letter: "A"
+[2025-12-03 11:26:49.246789]    Letter "A" -> index 0
+[2025-12-03 11:26:49.260628]    ✓ Added index 0
+[2025-12-03 11:26:49.273277]    Final indices: [0]
+[2025-12-03 11:26:49.284989] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:49.299494]    Text: What is a Cisco Webex Calling location?...
+[2025-12-03 11:26:49.309525]    Options count: 4
+[2025-12-03 11:26:49.322916]    Answer string: "A"
+[2025-12-03 11:26:49.334870]    Parsed indices: [0]
+[2025-12-03 11:26:49.346682]    Is multiple choice: false
+[2025-12-03 11:26:49.360198] ✅ Question finalized with explanation
+[2025-12-03 11:26:49.372961] 📝 Answer found: "B, C"
+[2025-12-03 11:26:49.385025] 🔍 Parsing answer: "B, C"
+[2025-12-03 11:26:49.395993]    Cleaned: "B,C"
+[2025-12-03 11:26:49.408661]    Letters after split: [B, C]
+[2025-12-03 11:26:49.421689]    Processing letter: "B"
+[2025-12-03 11:26:49.433612]    Letter "B" -> index 1
+[2025-12-03 11:26:49.445646]    ✓ Added index 1
+[2025-12-03 11:26:49.457434]    Processing letter: "C"
+[2025-12-03 11:26:49.469805]    Letter "C" -> index 2
+[2025-12-03 11:26:49.481514]    ✓ Added index 2
+[2025-12-03 11:26:49.492614]    Final indices: [1, 2]
+[2025-12-03 11:26:49.505920] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:49.518531]    Text: An engineer must deploy the Cisco Webex app to a W...
+[2025-12-03 11:26:49.531493]    Options count: 5
+[2025-12-03 11:26:49.543555]    Answer string: "B, C"
+[2025-12-03 11:26:49.556030]    Parsed indices: [1, 2]
+[2025-12-03 11:26:49.569749]    Is multiple choice: true
+[2025-12-03 11:26:49.582456] ✅ Question finalized with explanation
+[2025-12-03 11:26:49.593816] 📝 Answer found: "C"
+[2025-12-03 11:26:49.606007] 🔍 Parsing answer: "C"
+[2025-12-03 11:26:49.617040]    Cleaned: "C"
+[2025-12-03 11:26:49.629725]    Letters after split: [C]
+[2025-12-03 11:26:49.642375]    Processing letter: "C"
+[2025-12-03 11:26:49.654613]    Letter "C" -> index 2
+[2025-12-03 11:26:49.666345]    ✓ Added index 2
+[2025-12-03 11:26:49.704005]    Final indices: [2]
+[2025-12-03 11:26:49.716658] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:49.729048]    Text: An engineer must create a route pattern for a SIP ...
+[2025-12-03 11:26:49.740960]    Options count: 4
+[2025-12-03 11:26:49.753116]    Answer string: "C"
+[2025-12-03 11:26:49.765850]    Parsed indices: [2]
+[2025-12-03 11:26:49.777186]    Is multiple choice: false
+[2025-12-03 11:26:49.789581] ✅ Question finalized with explanation
+[2025-12-03 11:26:49.802437] 📝 Answer found: "B, C"
+[2025-12-03 11:26:49.814637] 🔍 Parsing answer: "B, C"
+[2025-12-03 11:26:49.826134]    Cleaned: "B,C"
+[2025-12-03 11:26:49.837627]    Letters after split: [B, C]
+[2025-12-03 11:26:49.854136]    Processing letter: "B"
+[2025-12-03 11:26:49.866675]    Letter "B" -> index 1
+[2025-12-03 11:26:49.880676]    ✓ Added index 1
+[2025-12-03 11:26:49.925837]    Processing letter: "C"
+[2025-12-03 11:26:49.936161]    Letter "C" -> index 2
+[2025-12-03 11:26:49.949932]    ✓ Added index 2
+[2025-12-03 11:26:49.962601]    Final indices: [1, 2]
+[2025-12-03 11:26:49.974725] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:49.986488]    Text: Which two recommendations are made to optimize Cis...
+[2025-12-03 11:26:49.998887]    Options count: 5
+[2025-12-03 11:26:50.012196]    Answer string: "B, C"
+[2025-12-03 11:26:50.024799]    Parsed indices: [1, 2]
+[2025-12-03 11:26:50.034642]    Is multiple choice: true
+[2025-12-03 11:26:50.047555] ✅ Question finalized with explanation
+[2025-12-03 11:26:50.060051] 📝 Answer found: "A"
+[2025-12-03 11:26:50.072911] 🔍 Parsing answer: "A"
+[2025-12-03 11:26:50.086627]    Cleaned: "A"
+[2025-12-03 11:26:50.100559]    Letters after split: [A]
+[2025-12-03 11:26:50.111126]    Processing letter: "A"
+[2025-12-03 11:26:50.123862]    Letter "A" -> index 0
+[2025-12-03 11:26:50.135566]    ✓ Added index 0
+[2025-12-03 11:26:50.148879]    Final indices: [0]
+[2025-12-03 11:26:50.160115] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:50.171368]    Text: An engineer is trying to implement a new IP phone ...
+[2025-12-03 11:26:50.184851]    Options count: 4
+[2025-12-03 11:26:50.207485]    Answer string: "A"
+[2025-12-03 11:26:50.218604]    Parsed indices: [0]
+[2025-12-03 11:26:50.230515]    Is multiple choice: false
+[2025-12-03 11:26:50.242702] ✅ Question finalized with explanation
+[2025-12-03 11:26:50.255241] 📝 Answer found: "A"
+[2025-12-03 11:26:50.268513] 🔍 Parsing answer: "A"
+[2025-12-03 11:26:50.280490]    Cleaned: "A"
+[2025-12-03 11:26:50.293677]    Letters after split: [A]
+[2025-12-03 11:26:50.305951]    Processing letter: "A"
+[2025-12-03 11:26:50.318467]    Letter "A" -> index 0
+[2025-12-03 11:26:50.331047]    ✓ Added index 0
+[2025-12-03 11:26:50.342339]    Final indices: [0]
+[2025-12-03 11:26:50.356533] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:50.368417]    Text: Refer to the exhibit. An engineer is configuring c...
+[2025-12-03 11:26:50.379801]    Options count: 4
+[2025-12-03 11:26:50.390981]    Answer string: "A"
+[2025-12-03 11:26:50.403062]    Parsed indices: [0]
+[2025-12-03 11:26:50.415569]    Is multiple choice: false
+[2025-12-03 11:26:50.426571] ✅ Question finalized with explanation
+[2025-12-03 11:26:50.441763] 📝 Answer found: "B, D"
+[2025-12-03 11:26:50.451732] 🔍 Parsing answer: "B, D"
+[2025-12-03 11:26:50.462268]    Cleaned: "B,D"
+[2025-12-03 11:26:50.474689]    Letters after split: [B, D]
+[2025-12-03 11:26:50.486473]    Processing letter: "B"
+[2025-12-03 11:26:50.498714]    Letter "B" -> index 1
+[2025-12-03 11:26:50.509777]    ✓ Added index 1
+[2025-12-03 11:26:50.521126]    Processing letter: "D"
+[2025-12-03 11:26:50.532642]    Letter "D" -> index 3
+[2025-12-03 11:26:50.544660]    ✓ Added index 3
+[2025-12-03 11:26:50.557422]    Final indices: [1, 3]
+[2025-12-03 11:26:50.568526] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:50.579720]    Text: An engineer configures a SIP trunk for MWI between...
+[2025-12-03 11:26:50.591694]    Options count: 5
+[2025-12-03 11:26:50.603100]    Answer string: "B, D"
+[2025-12-03 11:26:50.615510]    Parsed indices: [1, 3]
+[2025-12-03 11:26:50.626619]    Is multiple choice: true
+[2025-12-03 11:26:50.637509] ✅ Question finalized with explanation
+[2025-12-03 11:26:50.650569] 📝 Answer found: "A"
+[2025-12-03 11:26:50.661575] 🔍 Parsing answer: "A"
+[2025-12-03 11:26:50.673380]    Cleaned: "A"
+[2025-12-03 11:26:50.684758]    Letters after split: [A]
+[2025-12-03 11:26:50.696646]    Processing letter: "A"
+[2025-12-03 11:26:50.709525]    Letter "A" -> index 0
+[2025-12-03 11:26:50.720191]    ✓ Added index 0
+[2025-12-03 11:26:50.733485]    Final indices: [0]
+[2025-12-03 11:26:50.745334] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:50.756195]    Text: An engineer must deploy the Cisco Webex app to a s...
+[2025-12-03 11:26:50.770382]    Options count: 4
+[2025-12-03 11:26:50.782939]    Answer string: "A"
+[2025-12-03 11:26:50.794]    Parsed indices: [0]
+[2025-12-03 11:26:50.806286]    Is multiple choice: false
+[2025-12-03 11:26:50.818567] ✅ Question finalized with explanation
+[2025-12-03 11:26:50.832894] 📝 Answer found: "B, D"
+[2025-12-03 11:26:50.843680] 🔍 Parsing answer: "B, D"
+[2025-12-03 11:26:50.857258]    Cleaned: "B,D"
+[2025-12-03 11:26:50.868698]    Letters after split: [B, D]
+[2025-12-03 11:26:50.881500]    Processing letter: "B"
+[2025-12-03 11:26:50.892411]    Letter "B" -> index 1
+[2025-12-03 11:26:50.906115]    ✓ Added index 1
+[2025-12-03 11:26:50.918425]    Processing letter: "D"
+[2025-12-03 11:26:50.930885]    Letter "D" -> index 3
+[2025-12-03 11:26:50.942445]    ✓ Added index 3
+[2025-12-03 11:26:50.956118]    Final indices: [1, 3]
+[2025-12-03 11:26:50.967003] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:50.979087]    Text: An engineer must help a customer's administrator t...
+[2025-12-03 11:26:50.990984]    Options count: 5
+[2025-12-03 11:26:51.010930]    Answer string: "B, D"
+[2025-12-03 11:26:51.025550]    Parsed indices: [1, 3]
+[2025-12-03 11:26:51.041311]    Is multiple choice: true
+[2025-12-03 11:26:51.056568] ✅ Question finalized with explanation
+[2025-12-03 11:26:51.069782] 📝 Answer found: "B"
+[2025-12-03 11:26:51.082522] 🔍 Parsing answer: "B"
+[2025-12-03 11:26:51.096445]    Cleaned: "B"
+[2025-12-03 11:26:51.109570]    Letters after split: [B]
+[2025-12-03 11:26:51.123101]    Processing letter: "B"
+[2025-12-03 11:26:51.136485]    Letter "B" -> index 1
+[2025-12-03 11:26:51.148197]    ✓ Added index 1
+[2025-12-03 11:26:51.159500]    Final indices: [1]
+[2025-12-03 11:26:51.173138] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:51.184981]    Text: Refer to the exhibit. Cisco Unified Border Element...
+[2025-12-03 11:26:51.200662]    Options count: 4
+[2025-12-03 11:26:51.212194]    Answer string: "B"
+[2025-12-03 11:26:51.224725]    Parsed indices: [1]
+[2025-12-03 11:26:51.237288]    Is multiple choice: false
+[2025-12-03 11:26:51.250604] ✅ Question finalized with explanation
+[2025-12-03 11:26:51.262260] 📝 Answer found: "B"
+[2025-12-03 11:26:51.274637] 🔍 Parsing answer: "B"
+[2025-12-03 11:26:51.290763]    Cleaned: "B"
+[2025-12-03 11:26:51.304302]    Letters after split: [B]
+[2025-12-03 11:26:51.318784]    Processing letter: "B"
+[2025-12-03 11:26:51.333723]    Letter "B" -> index 1
+[2025-12-03 11:26:51.347631]    ✓ Added index 1
+[2025-12-03 11:26:51.361506]    Final indices: [1]
+[2025-12-03 11:26:51.373903] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:51.386451]    Text: A company wants to enable secure communications wi...
+[2025-12-03 11:26:51.399044]    Options count: 4
+[2025-12-03 11:26:51.411100]    Answer string: "B"
+[2025-12-03 11:26:51.424866]    Parsed indices: [1]
+[2025-12-03 11:26:51.437170]    Is multiple choice: false
+[2025-12-03 11:26:51.449036] ✅ Question finalized with explanation
+[2025-12-03 11:26:51.461540] 📝 Answer found: "B"
+[2025-12-03 11:26:51.473234] 🔍 Parsing answer: "B"
+[2025-12-03 11:26:51.486472]    Cleaned: "B"
+[2025-12-03 11:26:51.499123]    Letters after split: [B]
+[2025-12-03 11:26:51.512621]    Processing letter: "B"
+[2025-12-03 11:26:51.524849]    Letter "B" -> index 1
+[2025-12-03 11:26:51.536465]    ✓ Added index 1
+[2025-12-03 11:26:51.550259]    Final indices: [1]
+[2025-12-03 11:26:51.561931] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:51.575701]    Text: How are E.164 called-party numbers normalized on a...
+[2025-12-03 11:26:51.589440]    Options count: 4
+[2025-12-03 11:26:51.604445]    Answer string: "B"
+[2025-12-03 11:26:51.616320]    Parsed indices: [1]
+[2025-12-03 11:26:51.629435]    Is multiple choice: false
+[2025-12-03 11:26:51.641770] ✅ Question finalized with explanation
+[2025-12-03 11:26:51.653146] 📝 Answer found: "C"
+[2025-12-03 11:26:51.665491] 🔍 Parsing answer: "C"
+[2025-12-03 11:26:51.676306]    Cleaned: "C"
+[2025-12-03 11:26:51.689513]    Letters after split: [C]
+[2025-12-03 11:26:51.700760]    Processing letter: "C"
+[2025-12-03 11:26:51.712954]    Letter "C" -> index 2
+[2025-12-03 11:26:51.723885]    ✓ Added index 2
+[2025-12-03 11:26:51.735007]    Final indices: [2]
+[2025-12-03 11:26:51.747632] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:51.760142]    Text: An administrator troubleshoots call flows and susp...
+[2025-12-03 11:26:51.771425]    Options count: 4
+[2025-12-03 11:26:51.782901]    Answer string: "C"
+[2025-12-03 11:26:51.795616]    Parsed indices: [2]
+[2025-12-03 11:26:51.807148]    Is multiple choice: false
+[2025-12-03 11:26:51.819712] ✅ Question finalized with explanation
+[2025-12-03 11:26:51.832292] 📝 Answer found: "B"
+[2025-12-03 11:26:51.845722] 🔍 Parsing answer: "B"
+[2025-12-03 11:26:51.856212]    Cleaned: "B"
+[2025-12-03 11:26:51.869932]    Letters after split: [B]
+[2025-12-03 11:26:51.883925]    Processing letter: "B"
+[2025-12-03 11:26:51.896457]    Letter "B" -> index 1
+[2025-12-03 11:26:51.909524]    ✓ Added index 1
+[2025-12-03 11:26:51.921270]    Final indices: [1]
+[2025-12-03 11:26:51.934735] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:51.947816]    Text: Which option in Cisco Webex Calling must be used t...
+[2025-12-03 11:26:51.959903]    Options count: 4
+[2025-12-03 11:26:51.973053]    Answer string: "B"
+[2025-12-03 11:26:51.986134]    Parsed indices: [1]
+[2025-12-03 11:26:51.999114]    Is multiple choice: false
+[2025-12-03 11:26:52.010451] ✅ Question finalized with explanation
+[2025-12-03 11:26:52.021347] 📝 Answer found: "C"
+[2025-12-03 11:26:52.033481] 🔍 Parsing answer: "C"
+[2025-12-03 11:26:52.046009]    Cleaned: "C"
+[2025-12-03 11:26:52.057775]    Letters after split: [C]
+[2025-12-03 11:26:52.070099]    Processing letter: "C"
+[2025-12-03 11:26:52.082544]    Letter "C" -> index 2
+[2025-12-03 11:26:52.096393]    ✓ Added index 2
+[2025-12-03 11:26:52.109956]    Final indices: [2]
+[2025-12-03 11:26:52.121164] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:52.135574]    Text: A Cisco IP Phone 7841 that is registered to a Cisc...
+[2025-12-03 11:26:52.147509]    Options count: 4
+[2025-12-03 11:26:52.161212]    Answer string: "C"
+[2025-12-03 11:26:52.173202]    Parsed indices: [2]
+[2025-12-03 11:26:52.184903]    Is multiple choice: false
+[2025-12-03 11:26:52.196783] ✅ Question finalized with explanation
+[2025-12-03 11:26:52.208344] 📝 Answer found: "B"
+[2025-12-03 11:26:52.218471] 🔍 Parsing answer: "B"
+[2025-12-03 11:26:52.231603]    Cleaned: "B"
+[2025-12-03 11:26:52.243929]    Letters after split: [B]
+[2025-12-03 11:26:52.255845]    Processing letter: "B"
+[2025-12-03 11:26:52.268490]    Letter "B" -> index 1
+[2025-12-03 11:26:52.282830]    ✓ Added index 1
+[2025-12-03 11:26:52.293997]    Final indices: [1]
+[2025-12-03 11:26:52.306546] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:52.318576]    Text: Refer to the exhibit. Which codec should an engine...
+[2025-12-03 11:26:52.334021]    Options count: 4
+[2025-12-03 11:26:52.349688]    Answer string: "B"
+[2025-12-03 11:26:52.366159]    Parsed indices: [1]
+[2025-12-03 11:26:52.380546]    Is multiple choice: false
+[2025-12-03 11:26:52.391571] ✅ Question finalized with explanation
+[2025-12-03 11:26:52.404089] 📝 Answer found: "B"
+[2025-12-03 11:26:52.417093] 🔍 Parsing answer: "B"
+[2025-12-03 11:26:52.429931]    Cleaned: "B"
+[2025-12-03 11:26:52.442396]    Letters after split: [B]
+[2025-12-03 11:26:52.460043]    Processing letter: "B"
+[2025-12-03 11:26:52.474702]    Letter "B" -> index 1
+[2025-12-03 11:26:52.487987]    ✓ Added index 1
+[2025-12-03 11:26:52.503056]    Final indices: [1]
+[2025-12-03 11:26:52.516505] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:52.534846]    Text: Users dial a 9 before a 10-digit phone number to m...
+[2025-12-03 11:26:52.548747]    Options count: 4
+[2025-12-03 11:26:52.561498]    Answer string: "B"
+[2025-12-03 11:26:52.574465]    Parsed indices: [1]
+[2025-12-03 11:26:52.589992]    Is multiple choice: false
+[2025-12-03 11:26:52.604136] ✅ Question finalized with explanation
+[2025-12-03 11:26:52.619705] 📝 Answer found: "B"
+[2025-12-03 11:26:52.635110] 🔍 Parsing answer: "B"
+[2025-12-03 11:26:52.651388]    Cleaned: "B"
+[2025-12-03 11:26:52.664608]    Letters after split: [B]
+[2025-12-03 11:26:52.680935]    Processing letter: "B"
+[2025-12-03 11:26:52.697703]    Letter "B" -> index 1
+[2025-12-03 11:26:52.712958]    ✓ Added index 1
+[2025-12-03 11:26:52.726305]    Final indices: [1]
+[2025-12-03 11:26:52.739562] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:52.753436]    Text: An engineer is configuring a Cisco IOS XE gateway ...
+[2025-12-03 11:26:52.766299]    Options count: 4
+[2025-12-03 11:26:52.776680]    Answer string: "B"
+[2025-12-03 11:26:52.790560]    Parsed indices: [1]
+[2025-12-03 11:26:52.804099]    Is multiple choice: false
+[2025-12-03 11:26:52.816607] ✅ Question finalized with explanation
+[2025-12-03 11:26:52.829007] 📝 Answer found: "A"
+[2025-12-03 11:26:52.840735] 🔍 Parsing answer: "A"
+[2025-12-03 11:26:52.852949]    Cleaned: "A"
+[2025-12-03 11:26:52.865853]    Letters after split: [A]
+[2025-12-03 11:26:52.879538]    Processing letter: "A"
+[2025-12-03 11:26:52.893791]    Letter "A" -> index 0
+[2025-12-03 11:26:52.907288]    ✓ Added index 0
+[2025-12-03 11:26:52.920117]    Final indices: [0]
+[2025-12-03 11:26:52.933351] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:52.946538]    Text: Why is an end user's PC device not included in a Q...
+[2025-12-03 11:26:52.959507]    Options count: 4
+[2025-12-03 11:26:52.973558]    Answer string: "A"
+[2025-12-03 11:26:52.985541]    Parsed indices: [0]
+[2025-12-03 11:26:52.998761]    Is multiple choice: false
+[2025-12-03 11:26:53.011555] ✅ Question finalized with explanation
+[2025-12-03 11:26:53.024700] 📝 Answer found: ""
+[2025-12-03 11:26:53.037801] 📝 Answer found: "A, B"
+[2025-12-03 11:26:53.051358] 🔍 Parsing answer: "A, B"
+[2025-12-03 11:26:53.068012]    Cleaned: "A,B"
+[2025-12-03 11:26:53.083535]    Letters after split: [A, B]
+[2025-12-03 11:26:53.099015]    Processing letter: "A"
+[2025-12-03 11:26:53.112325]    Letter "A" -> index 0
+[2025-12-03 11:26:53.124873]    ✓ Added index 0
+[2025-12-03 11:26:53.139489]    Processing letter: "B"
+[2025-12-03 11:26:53.154084]    Letter "B" -> index 1
+[2025-12-03 11:26:53.166670]    ✓ Added index 1
+[2025-12-03 11:26:53.179063]    Final indices: [0, 1]
+[2025-12-03 11:26:53.192572] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:53.204193]    Text: What are two requirements for deploying Directory ...
+[2025-12-03 11:26:53.217213]    Options count: 5
+[2025-12-03 11:26:53.231403]    Answer string: "A, B"
+[2025-12-03 11:26:53.242399]    Parsed indices: [0, 1]
+[2025-12-03 11:26:53.254462]    Is multiple choice: true
+[2025-12-03 11:26:53.268364] ✅ Question finalized with explanation
+[2025-12-03 11:26:53.280946] 📝 Answer found: "B"
+[2025-12-03 11:26:53.296450] 🔍 Parsing answer: "B"
+[2025-12-03 11:26:53.312753]    Cleaned: "B"
+[2025-12-03 11:26:53.325600]    Letters after split: [B]
+[2025-12-03 11:26:53.337511]    Processing letter: "B"
+[2025-12-03 11:26:53.350375]    Letter "B" -> index 1
+[2025-12-03 11:26:53.362429]    ✓ Added index 1
+[2025-12-03 11:26:53.376183]    Final indices: [1]
+[2025-12-03 11:26:53.389374] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:53.402627]    Text: What is an advantage of using Cisco Webex Control ...
+[2025-12-03 11:26:53.416317]    Options count: 4
+[2025-12-03 11:26:53.429507]    Answer string: "B"
+[2025-12-03 11:26:53.440893]    Parsed indices: [1]
+[2025-12-03 11:26:53.453221]    Is multiple choice: false
+[2025-12-03 11:26:53.466575] ✅ Question finalized with explanation
+[2025-12-03 11:26:53.481631] 📝 Answer found: "D"
+[2025-12-03 11:26:53.493952] 🔍 Parsing answer: "D"
+[2025-12-03 11:26:53.508503]    Cleaned: "D"
+[2025-12-03 11:26:53.521190]    Letters after split: [D]
+[2025-12-03 11:26:53.536538]    Processing letter: "D"
+[2025-12-03 11:26:53.549945]    Letter "D" -> index 3
+[2025-12-03 11:26:53.562426]    ✓ Added index 3
+[2025-12-03 11:26:53.575626]    Final indices: [3]
+[2025-12-03 11:26:53.587517] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:53.601607]    Text: What should be used to detect common issues on a C...
+[2025-12-03 11:26:53.614724]    Options count: 4
+[2025-12-03 11:26:53.628857]    Answer string: "D"
+[2025-12-03 11:26:53.640992]    Parsed indices: [3]
+[2025-12-03 11:26:53.654265]    Is multiple choice: false
+[2025-12-03 11:26:53.669170] ✅ Question finalized with explanation
+[2025-12-03 11:26:53.683330] 📝 Answer found: "D"
+[2025-12-03 11:26:53.696750] 🔍 Parsing answer: "D"
+[2025-12-03 11:26:53.708373]    Cleaned: "D"
+[2025-12-03 11:26:53.721426]    Letters after split: [D]
+[2025-12-03 11:26:53.734766]    Processing letter: "D"
+[2025-12-03 11:26:53.746487]    Letter "D" -> index 3
+[2025-12-03 11:26:53.762686]    ✓ Added index 3
+[2025-12-03 11:26:53.774653]    Final indices: [3]
+[2025-12-03 11:26:53.787453] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:53.799712]    Text: Which user group is targeted by Mobile and Remote ...
+[2025-12-03 11:26:53.812512]    Options count: 4
+[2025-12-03 11:26:53.824995]    Answer string: "D"
+[2025-12-03 11:26:53.837535]    Parsed indices: [3]
+[2025-12-03 11:26:53.850260]    Is multiple choice: false
+[2025-12-03 11:26:53.861541] ✅ Question finalized with explanation
+[2025-12-03 11:26:53.873240] 📝 Answer found: "A"
+[2025-12-03 11:26:53.887336] 🔍 Parsing answer: "A"
+[2025-12-03 11:26:53.900238]    Cleaned: "A"
+[2025-12-03 11:26:53.913435]    Letters after split: [A]
+[2025-12-03 11:26:53.926305]    Processing letter: "A"
+[2025-12-03 11:26:53.939346]    Letter "A" -> index 0
+[2025-12-03 11:26:53.978035]    ✓ Added index 0
+[2025-12-03 11:26:53.992653]    Final indices: [0]
+[2025-12-03 11:26:54.004113] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:54.016925]    Text: An administrator must configure the Local Route Gr...
+[2025-12-03 11:26:54.029603]    Options count: 4
+[2025-12-03 11:26:54.042650]    Answer string: "A"
+[2025-12-03 11:26:54.054810]    Parsed indices: [0]
+[2025-12-03 11:26:54.068530]    Is multiple choice: false
+[2025-12-03 11:26:54.081018] ✅ Question finalized with explanation
+[2025-12-03 11:26:54.095578] 📝 Answer found: "D"
+[2025-12-03 11:26:54.110018] 🔍 Parsing answer: "D"
+[2025-12-03 11:26:54.124288]    Cleaned: "D"
+[2025-12-03 11:26:54.144026]    Letters after split: [D]
+[2025-12-03 11:26:54.156255]    Processing letter: "D"
+[2025-12-03 11:26:54.170028]    Letter "D" -> index 3
+[2025-12-03 11:26:54.182447]    ✓ Added index 3
+[2025-12-03 11:26:54.193734]    Final indices: [3]
+[2025-12-03 11:26:54.213707] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:54.224976]    Text: Refer to the exhibit. A customer reports that MTP ...
+[2025-12-03 11:26:54.239371]    Options count: 4
+[2025-12-03 11:26:54.260331]    Answer string: "D"
+[2025-12-03 11:26:54.272980]    Parsed indices: [3]
+[2025-12-03 11:26:54.286331]    Is multiple choice: false
+[2025-12-03 11:26:54.301550] 📝 Answer found: "B"
+[2025-12-03 11:26:54.313504] 🔍 Parsing answer: "B"
+[2025-12-03 11:26:54.325725]    Cleaned: "B"
+[2025-12-03 11:26:54.345640]    Letters after split: [B]
+[2025-12-03 11:26:54.357680]    Processing letter: "B"
+[2025-12-03 11:26:54.368681]    Letter "B" -> index 1
+[2025-12-03 11:26:54.381489]    ✓ Added index 1
+[2025-12-03 11:26:54.393547]    Final indices: [1]
+[2025-12-03 11:26:54.406252] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:54.419701]    Text: Which Cisco UCM service parameter is enabled to di...
+[2025-12-03 11:26:54.433459]    Options count: 4
+[2025-12-03 11:26:54.446431]    Answer string: "B"
+[2025-12-03 11:26:54.458206]    Parsed indices: [1]
+[2025-12-03 11:26:54.469778]    Is multiple choice: false
+[2025-12-03 11:26:54.483970] ✅ Question finalized with explanation
+[2025-12-03 11:26:54.500680] 📝 Answer found: "A, C"
+[2025-12-03 11:26:54.514595] 🔍 Parsing answer: "A, C"
+[2025-12-03 11:26:54.526227]    Cleaned: "A,C"
+[2025-12-03 11:26:54.546462]    Letters after split: [A, C]
+[2025-12-03 11:26:54.561106]    Processing letter: "A"
+[2025-12-03 11:26:54.572906]    Letter "A" -> index 0
+[2025-12-03 11:26:54.586511]    ✓ Added index 0
+[2025-12-03 11:26:54.598703]    Processing letter: "C"
+[2025-12-03 11:26:54.611583]    Letter "C" -> index 2
+[2025-12-03 11:26:54.624827]    ✓ Added index 2
+[2025-12-03 11:26:54.636552]    Final indices: [0, 2]
+[2025-12-03 11:26:54.649700] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:54.681402]    Text: An engineer is deploying the Webex app on Microsof...
+[2025-12-03 11:26:54.694032]    Options count: 5
+[2025-12-03 11:26:54.713057]    Answer string: "A, C"
+[2025-12-03 11:26:54.731606]    Parsed indices: [0, 2]
+[2025-12-03 11:26:54.747764]    Is multiple choice: true
+[2025-12-03 11:26:54.764750] ✅ Question finalized with explanation
+[2025-12-03 11:26:54.776467] 📝 Answer found: "C"
+[2025-12-03 11:26:54.791684] 🔍 Parsing answer: "C"
+[2025-12-03 11:26:54.809913]    Cleaned: "C"
+[2025-12-03 11:26:54.822935]    Letters after split: [C]
+[2025-12-03 11:26:54.834944]    Processing letter: "C"
+[2025-12-03 11:26:54.847508]    Letter "C" -> index 2
+[2025-12-03 11:26:54.859376]    ✓ Added index 2
+[2025-12-03 11:26:54.889390]    Final indices: [2]
+[2025-12-03 11:26:54.902248] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:54.914210]    Text: What are the predefined system call handlers in Ci...
+[2025-12-03 11:26:54.926255]    Options count: 4
+[2025-12-03 11:26:54.937908]    Answer string: "C"
+[2025-12-03 11:26:54.950859]    Parsed indices: [2]
+[2025-12-03 11:26:54.962562]    Is multiple choice: false
+[2025-12-03 11:26:54.974040] ✅ Question finalized with explanation
+[2025-12-03 11:26:54.986126] 📝 Answer found: "B"
+[2025-12-03 11:26:54.999004] 🔍 Parsing answer: "B"
+[2025-12-03 11:26:55.011141]    Cleaned: "B"
+[2025-12-03 11:26:55.024066]    Letters after split: [B]
+[2025-12-03 11:26:55.034644]    Processing letter: "B"
+[2025-12-03 11:26:55.047864]    Letter "B" -> index 1
+[2025-12-03 11:26:55.058451]    ✓ Added index 1
+[2025-12-03 11:26:55.071132]    Final indices: [1]
+[2025-12-03 11:26:55.084027] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:55.097656]    Text: What is a capability of a Cisco IOS XE media resou...
+[2025-12-03 11:26:55.111045]    Options count: 4
+[2025-12-03 11:26:55.123056]    Answer string: "B"
+[2025-12-03 11:26:55.136183]    Parsed indices: [1]
+[2025-12-03 11:26:55.149176]    Is multiple choice: false
+[2025-12-03 11:26:55.161468] ✅ Question finalized with explanation
+[2025-12-03 11:26:55.174095] 📝 Answer found: "A, C"
+[2025-12-03 11:26:55.184752] 🔍 Parsing answer: "A, C"
+[2025-12-03 11:26:55.202433]    Cleaned: "A,C"
+[2025-12-03 11:26:55.214558]    Letters after split: [A, C]
+[2025-12-03 11:26:55.230555]    Processing letter: "A"
+[2025-12-03 11:26:55.245481]    Letter "A" -> index 0
+[2025-12-03 11:26:55.258402]    ✓ Added index 0
+[2025-12-03 11:26:55.269750]    Processing letter: "C"
+[2025-12-03 11:26:55.281935]    Letter "C" -> index 2
+[2025-12-03 11:26:55.294146]    ✓ Added index 2
+[2025-12-03 11:26:55.306147]    Final indices: [0, 2]
+[2025-12-03 11:26:55.320069] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:55.332692]    Text: The security department will audit an IT departmen...
+[2025-12-03 11:26:55.344160]    Options count: 5
+[2025-12-03 11:26:55.364086]    Answer string: "A, C"
+[2025-12-03 11:26:55.375910]    Parsed indices: [0, 2]
+[2025-12-03 11:26:55.387965]    Is multiple choice: true
+[2025-12-03 11:26:55.400291] ✅ Question finalized with explanation
+[2025-12-03 11:26:55.413234] 📝 Answer found: "C"
+[2025-12-03 11:26:55.424888] 🔍 Parsing answer: "C"
+[2025-12-03 11:26:55.436499]    Cleaned: "C"
+[2025-12-03 11:26:55.450262]    Letters after split: [C]
+[2025-12-03 11:26:55.463489]    Processing letter: "C"
+[2025-12-03 11:26:55.480105]    Letter "C" -> index 2
+[2025-12-03 11:26:55.491010]    ✓ Added index 2
+[2025-12-03 11:26:55.503035]    Final indices: [2]
+[2025-12-03 11:26:55.515580] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:55.526434]    Text: When designing location-based CAC, how much overpr...
+[2025-12-03 11:26:55.550484]    Options count: 4
+[2025-12-03 11:26:55.563113]    Answer string: "C"
+[2025-12-03 11:26:55.575554]    Parsed indices: [2]
+[2025-12-03 11:26:55.589508]    Is multiple choice: false
+[2025-12-03 11:26:55.602905] ✅ Question finalized with explanation
+[2025-12-03 11:26:55.616670] 📝 Answer found: ""
+[2025-12-03 11:26:55.634954] 📝 Answer found: "C"
+[2025-12-03 11:26:55.651562] 🔍 Parsing answer: "C"
+[2025-12-03 11:26:55.663950]    Cleaned: "C"
+[2025-12-03 11:26:55.676195]    Letters after split: [C]
+[2025-12-03 11:26:55.689469]    Processing letter: "C"
+[2025-12-03 11:26:55.700884]    Letter "C" -> index 2
+[2025-12-03 11:26:55.716070]    ✓ Added index 2
+[2025-12-03 11:26:55.746019]    Final indices: [2]
+[2025-12-03 11:26:55.757479] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:55.769797]    Text: An end user at a remote site is trying to initiate...
+[2025-12-03 11:26:55.782387]    Options count: 4
+[2025-12-03 11:26:55.795749]    Answer string: "C"
+[2025-12-03 11:26:55.809581]    Parsed indices: [2]
+[2025-12-03 11:26:55.823034]    Is multiple choice: false
+[2025-12-03 11:26:55.836463] ✅ Question finalized with explanation
+[2025-12-03 11:26:55.848714] 📝 Answer found: "A"
+[2025-12-03 11:26:55.861574] 🔍 Parsing answer: "A"
+[2025-12-03 11:26:55.874048]    Cleaned: "A"
+[2025-12-03 11:26:55.886392]    Letters after split: [A]
+[2025-12-03 11:26:55.900683]    Processing letter: "A"
+[2025-12-03 11:26:55.912482]    Letter "A" -> index 0
+[2025-12-03 11:26:55.926610]    ✓ Added index 0
+[2025-12-03 11:26:55.938035]    Final indices: [0]
+[2025-12-03 11:26:55.951373] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:55.964378]    Text: An administrator configures international calling ...
+[2025-12-03 11:26:55.977924]    Options count: 4
+[2025-12-03 11:26:55.991078]    Answer string: "A"
+[2025-12-03 11:26:56.013550]    Parsed indices: [0]
+[2025-12-03 11:26:56.031545]    Is multiple choice: false
+[2025-12-03 11:26:56.048176] ✅ Question finalized with explanation
+[2025-12-03 11:26:56.059834] 📝 Answer found: "A"
+[2025-12-03 11:26:56.074702] 🔍 Parsing answer: "A"
+[2025-12-03 11:26:56.086743]    Cleaned: "A"
+[2025-12-03 11:26:56.102689]    Letters after split: [A]
+[2025-12-03 11:26:56.116190]    Processing letter: "A"
+[2025-12-03 11:26:56.128125]    Letter "A" -> index 0
+[2025-12-03 11:26:56.139407]    ✓ Added index 0
+[2025-12-03 11:26:56.152451]    Final indices: [0]
+[2025-12-03 11:26:56.164975] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:56.176460]    Text: Which command enables SIP OAuth mode on a Cisco UC...
+[2025-12-03 11:26:56.192817]    Options count: 4
+[2025-12-03 11:26:56.211060]    Answer string: "A"
+[2025-12-03 11:26:56.228491]    Parsed indices: [0]
+[2025-12-03 11:26:56.240870]    Is multiple choice: false
+[2025-12-03 11:26:56.274960] ✅ Question finalized with explanation
+[2025-12-03 11:26:56.287579] 📝 Answer found: "C"
+[2025-12-03 11:26:56.301640] 🔍 Parsing answer: "C"
+[2025-12-03 11:26:56.318494]    Cleaned: "C"
+[2025-12-03 11:26:56.331421]    Letters after split: [C]
+[2025-12-03 11:26:56.342471]    Processing letter: "C"
+[2025-12-03 11:26:56.356227]    Letter "C" -> index 2
+[2025-12-03 11:26:56.368782]    ✓ Added index 2
+[2025-12-03 11:26:56.383250]    Final indices: [2]
+[2025-12-03 11:26:56.397707] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:56.409831]    Text: A DTMF mismatch is occurring between an MGCP gatew...
+[2025-12-03 11:26:56.423400]    Options count: 4
+[2025-12-03 11:26:56.436503]    Answer string: "C"
+[2025-12-03 11:26:56.449902]    Parsed indices: [2]
+[2025-12-03 11:26:56.462674]    Is multiple choice: false
+[2025-12-03 11:26:56.475766] ✅ Question finalized with explanation
+[2025-12-03 11:26:56.486532] 📝 Answer found: "D"
+[2025-12-03 11:26:56.498720] 🔍 Parsing answer: "D"
+[2025-12-03 11:26:56.514641]    Cleaned: "D"
+[2025-12-03 11:26:56.547634]    Letters after split: [D]
+[2025-12-03 11:26:56.559240]    Processing letter: "D"
+[2025-12-03 11:26:56.571381]    Letter "D" -> index 3
+[2025-12-03 11:26:56.584585]    ✓ Added index 3
+[2025-12-03 11:26:56.596819]    Final indices: [3]
+[2025-12-03 11:26:56.609945] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:56.624902]    Text: Which settings are needed to configure the SIP rou...
+[2025-12-03 11:26:56.638016]    Options count: 4
+[2025-12-03 11:26:56.651343]    Answer string: "D"
+[2025-12-03 11:26:56.664456]    Parsed indices: [3]
+[2025-12-03 11:26:56.675790]    Is multiple choice: false
+[2025-12-03 11:26:56.687604] ✅ Question finalized with explanation
+[2025-12-03 11:26:56.700471] 📝 Answer found: "D"
+[2025-12-03 11:26:56.713679] 🔍 Parsing answer: "D"
+[2025-12-03 11:26:56.726353]    Cleaned: "D"
+[2025-12-03 11:26:56.739152]    Letters after split: [D]
+[2025-12-03 11:26:56.752224]    Processing letter: "D"
+[2025-12-03 11:26:56.766339]    Letter "D" -> index 3
+[2025-12-03 11:26:56.778393]    ✓ Added index 3
+[2025-12-03 11:26:56.790933]    Final indices: [3]
+[2025-12-03 11:26:56.803508] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:56.816344]    Text: What is an advantage of Cisco Collaboration Flex P...
+[2025-12-03 11:26:56.829471]    Options count: 4
+[2025-12-03 11:26:56.842645]    Answer string: "D"
+[2025-12-03 11:26:56.856150]    Parsed indices: [3]
+[2025-12-03 11:26:56.875090]    Is multiple choice: false
+[2025-12-03 11:26:56.890936] ✅ Question finalized with explanation
+[2025-12-03 11:26:56.903106] 📝 Answer found: "A, B"
+[2025-12-03 11:26:56.916346] 🔍 Parsing answer: "A, B"
+[2025-12-03 11:26:56.929280]    Cleaned: "A,B"
+[2025-12-03 11:26:56.940928]    Letters after split: [A, B]
+[2025-12-03 11:26:56.954863]    Processing letter: "A"
+[2025-12-03 11:26:56.968769]    Letter "A" -> index 0
+[2025-12-03 11:26:56.984578]    ✓ Added index 0
+[2025-12-03 11:26:56.997692]    Processing letter: "B"
+[2025-12-03 11:26:57.011393]    Letter "B" -> index 1
+[2025-12-03 11:26:57.023031]    ✓ Added index 1
+[2025-12-03 11:26:57.036252]    Final indices: [0, 1]
+[2025-12-03 11:26:57.048848] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:57.062300]    Text: During the Cisco IP Phone registration process, th...
+[2025-12-03 11:26:57.076267]    Options count: 5
+[2025-12-03 11:26:57.090564]    Answer string: "A, B"
+[2025-12-03 11:26:57.106588]    Parsed indices: [0, 1]
+[2025-12-03 11:26:57.120984]    Is multiple choice: true
+[2025-12-03 11:26:57.134929] ✅ Question finalized with explanation
+[2025-12-03 11:26:57.148687] 📝 Answer found: "B"
+[2025-12-03 11:26:57.163727] 🔍 Parsing answer: "B"
+[2025-12-03 11:26:57.179438]    Cleaned: "B"
+[2025-12-03 11:26:57.192963]    Letters after split: [B]
+[2025-12-03 11:26:57.205843]    Processing letter: "B"
+[2025-12-03 11:26:57.221235]    Letter "B" -> index 1
+[2025-12-03 11:26:57.232725]    ✓ Added index 1
+[2025-12-03 11:26:57.245358]    Final indices: [1]
+[2025-12-03 11:26:57.257477] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:57.270613]    Text: Which DHCP option must be set up for new phones to...
+[2025-12-03 11:26:57.283495]    Options count: 4
+[2025-12-03 11:26:57.297062]    Answer string: "B"
+[2025-12-03 11:26:57.308292]    Parsed indices: [1]
+[2025-12-03 11:26:57.324101]    Is multiple choice: false
+[2025-12-03 11:26:57.336594] ✅ Question finalized with explanation
+[2025-12-03 11:26:57.350471] 📝 Answer found: "A"
+[2025-12-03 11:26:57.362407] 🔍 Parsing answer: "A"
+[2025-12-03 11:26:57.375577]    Cleaned: "A"
+[2025-12-03 11:26:57.387760]    Letters after split: [A]
+[2025-12-03 11:26:57.401423]    Processing letter: "A"
+[2025-12-03 11:26:57.414324]    Letter "A" -> index 0
+[2025-12-03 11:26:57.426202]    ✓ Added index 0
+[2025-12-03 11:26:57.439308]    Final indices: [0]
+[2025-12-03 11:26:57.452241] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:57.479700]    Text: Which type of message must an administrator config...
+[2025-12-03 11:26:57.491279]    Options count: 4
+[2025-12-03 11:26:57.504467]    Answer string: "A"
+[2025-12-03 11:26:57.530983]    Parsed indices: [0]
+[2025-12-03 11:26:57.545282]    Is multiple choice: false
+[2025-12-03 11:26:57.559719] ✅ Question finalized with explanation
+[2025-12-03 11:26:57.574248] 📝 Answer found: "C, D"
+[2025-12-03 11:26:57.586472] 🔍 Parsing answer: "C, D"
+[2025-12-03 11:26:57.601515]    Cleaned: "C,D"
+[2025-12-03 11:26:57.614272]    Letters after split: [C, D]
+[2025-12-03 11:26:57.628935]    Processing letter: "C"
+[2025-12-03 11:26:57.642633]    Letter "C" -> index 2
+[2025-12-03 11:26:57.660030]    ✓ Added index 2
+[2025-12-03 11:26:57.673020]    Processing letter: "D"
+[2025-12-03 11:26:57.688132]    Letter "D" -> index 3
+[2025-12-03 11:26:57.704417]    ✓ Added index 3
+[2025-12-03 11:26:57.719667]    Final indices: [2, 3]
+[2025-12-03 11:26:57.739198] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:57.754365]    Text: When a call is delivered to a gateway, the calling...
+[2025-12-03 11:26:57.766886]    Options count: 5
+[2025-12-03 11:26:57.783247]    Answer string: "C, D"
+[2025-12-03 11:26:57.794617]    Parsed indices: [2, 3]
+[2025-12-03 11:26:57.806226]    Is multiple choice: true
+[2025-12-03 11:26:57.818638] ✅ Question finalized with explanation
+[2025-12-03 11:26:57.831339] 📝 Answer found: "A, C"
+[2025-12-03 11:26:57.843773] 🔍 Parsing answer: "A, C"
+[2025-12-03 11:26:57.856072]    Cleaned: "A,C"
+[2025-12-03 11:26:57.868580]    Letters after split: [A, C]
+[2025-12-03 11:26:57.881648]    Processing letter: "A"
+[2025-12-03 11:26:57.894098]    Letter "A" -> index 0
+[2025-12-03 11:26:57.906015]    ✓ Added index 0
+[2025-12-03 11:26:57.921385]    Processing letter: "C"
+[2025-12-03 11:26:57.933099]    Letter "C" -> index 2
+[2025-12-03 11:26:57.947111]    ✓ Added index 2
+[2025-12-03 11:26:57.960031]    Final indices: [0, 2]
+[2025-12-03 11:26:57.973127] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:58.012981]    Text: Refer to the exhibit. An engineer is integrating C...
+[2025-12-03 11:26:58.025471]    Options count: 5
+[2025-12-03 11:26:58.050241]    Answer string: "A, C"
+[2025-12-03 11:26:58.064846]    Parsed indices: [0, 2]
+[2025-12-03 11:26:58.081292]    Is multiple choice: true
+[2025-12-03 11:26:58.103074] 📝 Answer found: "A"
+[2025-12-03 11:26:58.134790] 🔍 Parsing answer: "A"
+[2025-12-03 11:26:58.147666]    Cleaned: "A"
+[2025-12-03 11:26:58.175619]    Letters after split: [A]
+[2025-12-03 11:26:58.187693]    Processing letter: "A"
+[2025-12-03 11:26:58.209633]    Letter "A" -> index 0
+[2025-12-03 11:26:58.228029]    ✓ Added index 0
+[2025-12-03 11:26:58.242668]    Final indices: [0]
+[2025-12-03 11:26:58.254244] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:58.266671]    Text: What is the purpose of bandwidth management when d...
+[2025-12-03 11:26:58.297475]    Options count: 4
+[2025-12-03 11:26:58.312612]    Answer string: "A"
+[2025-12-03 11:26:58.326290]    Parsed indices: [0]
+[2025-12-03 11:26:58.347620]    Is multiple choice: false
+[2025-12-03 11:26:58.362279] ✅ Question finalized with explanation
+[2025-12-03 11:26:58.375567] 📝 Answer found: "A"
+[2025-12-03 11:26:58.390723] 🔍 Parsing answer: "A"
+[2025-12-03 11:26:58.405942]    Cleaned: "A"
+[2025-12-03 11:26:58.420047]    Letters after split: [A]
+[2025-12-03 11:26:58.433049]    Processing letter: "A"
+[2025-12-03 11:26:58.447691]    Letter "A" -> index 0
+[2025-12-03 11:26:58.463402]    ✓ Added index 0
+[2025-12-03 11:26:58.474711]    Final indices: [0]
+[2025-12-03 11:26:58.487946] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:58.500461]    Text: Which external DNS SRV record must be present for ...
+[2025-12-03 11:26:58.520089]    Options count: 4
+[2025-12-03 11:26:58.534620]    Answer string: "A"
+[2025-12-03 11:26:58.547874]    Parsed indices: [0]
+[2025-12-03 11:26:58.561357]    Is multiple choice: false
+[2025-12-03 11:26:58.576304] ✅ Question finalized with explanation
+[2025-12-03 11:26:58.589402] 📝 Answer found: "D"
+[2025-12-03 11:26:58.606011] 🔍 Parsing answer: "D"
+[2025-12-03 11:26:58.621063]    Cleaned: "D"
+[2025-12-03 11:26:58.636175]    Letters after split: [D]
+[2025-12-03 11:26:58.652538]    Processing letter: "D"
+[2025-12-03 11:26:58.673178]    Letter "D" -> index 3
+[2025-12-03 11:26:58.693747]    ✓ Added index 3
+[2025-12-03 11:26:58.711433]    Final indices: [3]
+[2025-12-03 11:26:58.729517] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:58.750057]    Text: A Cisco TelePresence SX80 suddenly has issues disp...
+[2025-12-03 11:26:58.765781]    Options count: 4
+[2025-12-03 11:26:58.782239]    Answer string: "D"
+[2025-12-03 11:26:58.801323]    Parsed indices: [3]
+[2025-12-03 11:26:58.814510]    Is multiple choice: false
+[2025-12-03 11:26:58.829545] ✅ Question finalized with explanation
+[2025-12-03 11:26:58.843685] 📝 Answer found: "A"
+[2025-12-03 11:26:58.862515] 🔍 Parsing answer: "A"
+[2025-12-03 11:26:58.875028]    Cleaned: "A"
+[2025-12-03 11:26:58.889554]    Letters after split: [A]
+[2025-12-03 11:26:58.902260]    Processing letter: "A"
+[2025-12-03 11:26:58.926404]    Letter "A" -> index 0
+[2025-12-03 11:26:58.939252]    ✓ Added index 0
+[2025-12-03 11:26:58.959722]    Final indices: [0]
+[2025-12-03 11:26:58.973211] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:58.990845]    Text: What is an indicator of network congestion in VoIP...
+[2025-12-03 11:26:59.006125]    Options count: 4
+[2025-12-03 11:26:59.019926]    Answer string: "A"
+[2025-12-03 11:26:59.034983]    Parsed indices: [0]
+[2025-12-03 11:26:59.048838]    Is multiple choice: false
+[2025-12-03 11:26:59.062116] ✅ Question finalized with explanation
+[2025-12-03 11:26:59.074128] 📝 Answer found: "A"
+[2025-12-03 11:26:59.087297] 🔍 Parsing answer: "A"
+[2025-12-03 11:26:59.105993]    Cleaned: "A"
+[2025-12-03 11:26:59.120293]    Letters after split: [A]
+[2025-12-03 11:26:59.135055]    Processing letter: "A"
+[2025-12-03 11:26:59.147754]    Letter "A" -> index 0
+[2025-12-03 11:26:59.159975]    ✓ Added index 0
+[2025-12-03 11:26:59.173860]    Final indices: [0]
+[2025-12-03 11:26:59.189607] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:59.202390]    Text: An engineer has a Cisco UCM cluster on version 12....
+[2025-12-03 11:26:59.216062]    Options count: 4
+[2025-12-03 11:26:59.230659]    Answer string: "A"
+[2025-12-03 11:26:59.245519]    Parsed indices: [0]
+[2025-12-03 11:26:59.260548]    Is multiple choice: false
+[2025-12-03 11:26:59.276515] ✅ Question finalized with explanation
+[2025-12-03 11:26:59.289463] 📝 Answer found: "D"
+[2025-12-03 11:26:59.304528] 🔍 Parsing answer: "D"
+[2025-12-03 11:26:59.318782]    Cleaned: "D"
+[2025-12-03 11:26:59.332641]    Letters after split: [D]
+[2025-12-03 11:26:59.347613]    Processing letter: "D"
+[2025-12-03 11:26:59.363154]    Letter "D" -> index 3
+[2025-12-03 11:26:59.376536]    ✓ Added index 3
+[2025-12-03 11:26:59.393788]    Final indices: [3]
+[2025-12-03 11:26:59.406719] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:59.420356]    Text: Refer to the exhibit. A call to an international n...
+[2025-12-03 11:26:59.432795]    Options count: 4
+[2025-12-03 11:26:59.446636]    Answer string: "D"
+[2025-12-03 11:26:59.475547]    Parsed indices: [3]
+[2025-12-03 11:26:59.490675]    Is multiple choice: false
+[2025-12-03 11:26:59.521185] ✅ Question finalized with explanation
+[2025-12-03 11:26:59.535109] 📝 Answer found: "A"
+[2025-12-03 11:26:59.548568] 🔍 Parsing answer: "A"
+[2025-12-03 11:26:59.561847]    Cleaned: "A"
+[2025-12-03 11:26:59.573175]    Letters after split: [A]
+[2025-12-03 11:26:59.586515]    Processing letter: "A"
+[2025-12-03 11:26:59.603029]    Letter "A" -> index 0
+[2025-12-03 11:26:59.619695]    ✓ Added index 0
+[2025-12-03 11:26:59.640684]    Final indices: [0]
+[2025-12-03 11:26:59.652796] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:59.666617]    Text: Refer to the exhibit. Which troubleshooting step m...
+[2025-12-03 11:26:59.682934]    Options count: 4
+[2025-12-03 11:26:59.699693]    Answer string: "A"
+[2025-12-03 11:26:59.711628]    Parsed indices: [0]
+[2025-12-03 11:26:59.724713]    Is multiple choice: false
+[2025-12-03 11:26:59.739486] 📝 Answer found: "D"
+[2025-12-03 11:26:59.780717] 🔍 Parsing answer: "D"
+[2025-12-03 11:26:59.792298]    Cleaned: "D"
+[2025-12-03 11:26:59.806151]    Letters after split: [D]
+[2025-12-03 11:26:59.819359]    Processing letter: "D"
+[2025-12-03 11:26:59.832783]    Letter "D" -> index 3
+[2025-12-03 11:26:59.871558]    ✓ Added index 3
+[2025-12-03 11:26:59.885371]    Final indices: [3]
+[2025-12-03 11:26:59.904127] ✅ Question created immediately after Answer:
+[2025-12-03 11:26:59.915782]    Text: An administrator must configure several audio code...
+[2025-12-03 11:26:59.929690]    Options count: 4
+[2025-12-03 11:26:59.946097]    Answer string: "D"
+[2025-12-03 11:26:59.978066]    Parsed indices: [3]
+[2025-12-03 11:26:59.995976]    Is multiple choice: false
+[2025-12-03 11:27:00.009196] ✅ Question finalized with explanation
+[2025-12-03 11:27:00.026259] 📝 Answer found: "A"
+[2025-12-03 11:27:00.040905] 🔍 Parsing answer: "A"
+[2025-12-03 11:27:00.055829]    Cleaned: "A"
+[2025-12-03 11:27:00.089331]    Letters after split: [A]
+[2025-12-03 11:27:00.111259]    Processing letter: "A"
+[2025-12-03 11:27:00.127504]    Letter "A" -> index 0
+[2025-12-03 11:27:00.140915]    ✓ Added index 0
+[2025-12-03 11:27:00.154901]    Final indices: [0]
+[2025-12-03 11:27:00.167081] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:00.180890]    Text: All calls that involve external parties must be ba...
+[2025-12-03 11:27:00.194081]    Options count: 4
+[2025-12-03 11:27:00.207519]    Answer string: "A"
+[2025-12-03 11:27:00.219881]    Parsed indices: [0]
+[2025-12-03 11:27:00.248765]    Is multiple choice: false
+[2025-12-03 11:27:00.262846] ✅ Question finalized with explanation
+[2025-12-03 11:27:00.278006] 📝 Answer found: "B"
+[2025-12-03 11:27:00.289436] 🔍 Parsing answer: "B"
+[2025-12-03 11:27:00.307368]    Cleaned: "B"
+[2025-12-03 11:27:00.319967]    Letters after split: [B]
+[2025-12-03 11:27:00.332943]    Processing letter: "B"
+[2025-12-03 11:27:00.347892]    Letter "B" -> index 1
+[2025-12-03 11:27:00.359883]    ✓ Added index 1
+[2025-12-03 11:27:00.378078]    Final indices: [1]
+[2025-12-03 11:27:00.399605] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:00.413508]    Text: Refer to the exhibit. What is the result of applyi...
+[2025-12-03 11:27:00.429721]    Options count: 4
+[2025-12-03 11:27:00.443871]    Answer string: "B"
+[2025-12-03 11:27:00.460998]    Parsed indices: [1]
+[2025-12-03 11:27:00.477884]    Is multiple choice: false
+[2025-12-03 11:27:00.492613] 📝 Answer found: "A"
+[2025-12-03 11:27:00.520125] 🔍 Parsing answer: "A"
+[2025-12-03 11:27:00.539437]    Cleaned: "A"
+[2025-12-03 11:27:00.554224]    Letters after split: [A]
+[2025-12-03 11:27:00.566364]    Processing letter: "A"
+[2025-12-03 11:27:00.580749]    Letter "A" -> index 0
+[2025-12-03 11:27:00.599855]    ✓ Added index 0
+[2025-12-03 11:27:00.613819]    Final indices: [0]
+[2025-12-03 11:27:00.629215] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:00.643463]    Text: The IT department is deploying additional IP phone...
+[2025-12-03 11:27:00.659462]    Options count: 4
+[2025-12-03 11:27:00.672792]    Answer string: "A"
+[2025-12-03 11:27:00.686291]    Parsed indices: [0]
+[2025-12-03 11:27:00.698727]    Is multiple choice: false
+[2025-12-03 11:27:00.711535] ✅ Question finalized with explanation
+[2025-12-03 11:27:00.726244] 📝 Answer found: "B"
+[2025-12-03 11:27:00.737840] 🔍 Parsing answer: "B"
+[2025-12-03 11:27:00.751420]    Cleaned: "B"
+[2025-12-03 11:27:00.764601]    Letters after split: [B]
+[2025-12-03 11:27:00.786139]    Processing letter: "B"
+[2025-12-03 11:27:00.803022]    Letter "B" -> index 1
+[2025-12-03 11:27:00.816548]    ✓ Added index 1
+[2025-12-03 11:27:00.847767]    Final indices: [1]
+[2025-12-03 11:27:00.865875] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:00.878896]    Text: Which Cisco UCM configuration is required for SIP ...
+[2025-12-03 11:27:00.894907]    Options count: 4
+[2025-12-03 11:27:00.909787]    Answer string: "B"
+[2025-12-03 11:27:00.922934]    Parsed indices: [1]
+[2025-12-03 11:27:00.939571]    Is multiple choice: false
+[2025-12-03 11:27:00.954094] ✅ Question finalized with explanation
+[2025-12-03 11:27:00.968235] 📝 Answer found: "D"
+[2025-12-03 11:27:00.982168] 🔍 Parsing answer: "D"
+[2025-12-03 11:27:00.996692]    Cleaned: "D"
+[2025-12-03 11:27:01.009866]    Letters after split: [D]
+[2025-12-03 11:27:01.023894]    Processing letter: "D"
+[2025-12-03 11:27:01.039533]    Letter "D" -> index 3
+[2025-12-03 11:27:01.051675]    ✓ Added index 3
+[2025-12-03 11:27:01.064436]    Final indices: [3]
+[2025-12-03 11:27:01.079676] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:01.096667]    Text: Refer to the exhibit. A collaboration engineer add...
+[2025-12-03 11:27:01.122953]    Options count: 4
+[2025-12-03 11:27:01.152489]    Answer string: "D"
+[2025-12-03 11:27:01.165576]    Parsed indices: [3]
+[2025-12-03 11:27:01.176347]    Is multiple choice: false
+[2025-12-03 11:27:01.189373] 📝 Answer found: "B"
+[2025-12-03 11:27:01.202761] 🔍 Parsing answer: "B"
+[2025-12-03 11:27:01.216937]    Cleaned: "B"
+[2025-12-03 11:27:01.230819]    Letters after split: [B]
+[2025-12-03 11:27:01.253996]    Processing letter: "B"
+[2025-12-03 11:27:01.268137]    Letter "B" -> index 1
+[2025-12-03 11:27:01.281665]    ✓ Added index 1
+[2025-12-03 11:27:01.295605]    Final indices: [1]
+[2025-12-03 11:27:01.325800] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:01.354141]    Text: Refer to the exhibit. An engineer configured a cod...
+[2025-12-03 11:27:01.368055]    Options count: 4
+[2025-12-03 11:27:01.383134]    Answer string: "B"
+[2025-12-03 11:27:01.397769]    Parsed indices: [1]
+[2025-12-03 11:27:01.411429]    Is multiple choice: false
+[2025-12-03 11:27:01.426363] ✅ Question finalized with explanation
+[2025-12-03 11:27:01.439600] 📝 Answer found: "B"
+[2025-12-03 11:27:01.453202] 🔍 Parsing answer: "B"
+[2025-12-03 11:27:01.465790]    Cleaned: "B"
+[2025-12-03 11:27:01.479147]    Letters after split: [B]
+[2025-12-03 11:27:01.490840]    Processing letter: "B"
+[2025-12-03 11:27:01.505928]    Letter "B" -> index 1
+[2025-12-03 11:27:01.521064]    ✓ Added index 1
+[2025-12-03 11:27:01.533393]    Final indices: [1]
+[2025-12-03 11:27:01.550888] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:01.579491]    Text: An engineer is experiencing congestion on the netw...
+[2025-12-03 11:27:01.592538]    Options count: 4
+[2025-12-03 11:27:01.605966]    Answer string: "B"
+[2025-12-03 11:27:01.618626]    Parsed indices: [1]
+[2025-12-03 11:27:01.631716]    Is multiple choice: false
+[2025-12-03 11:27:01.665886] ✅ Question finalized with explanation
+[2025-12-03 11:27:01.679637] 📝 Answer found: "C"
+[2025-12-03 11:27:01.710050] 🔍 Parsing answer: "C"
+[2025-12-03 11:27:01.739451]    Cleaned: "C"
+[2025-12-03 11:27:01.756125]    Letters after split: [C]
+[2025-12-03 11:27:01.790742]    Processing letter: "C"
+[2025-12-03 11:27:01.802265]    Letter "C" -> index 2
+[2025-12-03 11:27:01.818088]    ✓ Added index 2
+[2025-12-03 11:27:01.830534]    Final indices: [2]
+[2025-12-03 11:27:01.843790] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:01.858896]    Text: An engineer is troubleshooting a Primary Rate Inte...
+[2025-12-03 11:27:01.871340]    Options count: 4
+[2025-12-03 11:27:01.884828]    Answer string: "C"
+[2025-12-03 11:27:01.897570]    Parsed indices: [2]
+[2025-12-03 11:27:01.909685]    Is multiple choice: false
+[2025-12-03 11:27:01.922735] ✅ Question finalized with explanation
+[2025-12-03 11:27:01.936303] 📝 Answer found: "B"
+[2025-12-03 11:27:01.948699] 🔍 Parsing answer: "B"
+[2025-12-03 11:27:01.965127]    Cleaned: "B"
+[2025-12-03 11:27:01.979069]    Letters after split: [B]
+[2025-12-03 11:27:01.992322]    Processing letter: "B"
+[2025-12-03 11:27:02.006903]    Letter "B" -> index 1
+[2025-12-03 11:27:02.037722]    ✓ Added index 1
+[2025-12-03 11:27:02.051696]    Final indices: [1]
+[2025-12-03 11:27:02.064800] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:02.084734]    Text: Refer to the exhibit. An engineer must implement t...
+[2025-12-03 11:27:02.097953]    Options count: 4
+[2025-12-03 11:27:02.111561]    Answer string: "B"
+[2025-12-03 11:27:02.143975]    Parsed indices: [1]
+[2025-12-03 11:27:02.156021]    Is multiple choice: false
+[2025-12-03 11:27:02.169935] 📝 Answer found: "C"
+[2025-12-03 11:27:02.187604] 🔍 Parsing answer: "C"
+[2025-12-03 11:27:02.215074]    Cleaned: "C"
+[2025-12-03 11:27:02.232543]    Letters after split: [C]
+[2025-12-03 11:27:02.246721]    Processing letter: "C"
+[2025-12-03 11:27:02.281647]    Letter "C" -> index 2
+[2025-12-03 11:27:02.314810]    ✓ Added index 2
+[2025-12-03 11:27:02.328978]    Final indices: [2]
+[2025-12-03 11:27:02.361519] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:02.373135]    Text: Which field is configured to change the caller ID ...
+[2025-12-03 11:27:02.386305]    Options count: 4
+[2025-12-03 11:27:02.401710]    Answer string: "C"
+[2025-12-03 11:27:02.415371]    Parsed indices: [2]
+[2025-12-03 11:27:02.431999]    Is multiple choice: false
+[2025-12-03 11:27:02.452443] ✅ Question finalized with explanation
+[2025-12-03 11:27:02.467211] 📝 Answer found: "A, C"
+[2025-12-03 11:27:02.482381] 🔍 Parsing answer: "A, C"
+[2025-12-03 11:27:02.499724]    Cleaned: "A,C"
+[2025-12-03 11:27:02.513412]    Letters after split: [A, C]
+[2025-12-03 11:27:02.528454]    Processing letter: "A"
+[2025-12-03 11:27:02.540908]    Letter "A" -> index 0
+[2025-12-03 11:27:02.555914]    ✓ Added index 0
+[2025-12-03 11:27:02.568418]    Processing letter: "C"
+[2025-12-03 11:27:02.584870]    Letter "C" -> index 2
+[2025-12-03 11:27:02.598661]    ✓ Added index 2
+[2025-12-03 11:27:02.617167]    Final indices: [0, 2]
+[2025-12-03 11:27:02.636430] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:02.650692]    Text: Which two devices are supported by the Flexible DS...
+[2025-12-03 11:27:02.662572]    Options count: 5
+[2025-12-03 11:27:02.676263]    Answer string: "A, C"
+[2025-12-03 11:27:02.693959]    Parsed indices: [0, 2]
+[2025-12-03 11:27:02.709562]    Is multiple choice: true
+[2025-12-03 11:27:02.726312] ✅ Question finalized with explanation
+[2025-12-03 11:27:02.742307] 📝 Answer found: "A"
+[2025-12-03 11:27:02.758764] 🔍 Parsing answer: "A"
+[2025-12-03 11:27:02.774682]    Cleaned: "A"
+[2025-12-03 11:27:02.790671]    Letters after split: [A]
+[2025-12-03 11:27:02.805816]    Processing letter: "A"
+[2025-12-03 11:27:02.821127]    Letter "A" -> index 0
+[2025-12-03 11:27:02.834651]    ✓ Added index 0
+[2025-12-03 11:27:02.856100]    Final indices: [0]
+[2025-12-03 11:27:02.872827] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:02.887548]    Text: Refer to the exhibit. An engineer collects a SIP t...
+[2025-12-03 11:27:02.902883]    Options count: 4
+[2025-12-03 11:27:02.915944]    Answer string: "A"
+[2025-12-03 11:27:02.932642]    Parsed indices: [0]
+[2025-12-03 11:27:02.946674]    Is multiple choice: false
+[2025-12-03 11:27:02.969734] ✅ Question finalized with explanation
+[2025-12-03 11:27:02.984651] 📝 Answer found: "A"
+[2025-12-03 11:27:02.999960] 🔍 Parsing answer: "A"
+[2025-12-03 11:27:03.014734]    Cleaned: "A"
+[2025-12-03 11:27:03.027244]    Letters after split: [A]
+[2025-12-03 11:27:03.042520]    Processing letter: "A"
+[2025-12-03 11:27:03.056275]    Letter "A" -> index 0
+[2025-12-03 11:27:03.071555]    ✓ Added index 0
+[2025-12-03 11:27:03.084864]    Final indices: [0]
+[2025-12-03 11:27:03.098894] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:03.112493]    Text: Which call flow matches traffic from a Mobile and ...
+[2025-12-03 11:27:03.125565]    Options count: 4
+[2025-12-03 11:27:03.140831]    Answer string: "A"
+[2025-12-03 11:27:03.168487]    Parsed indices: [0]
+[2025-12-03 11:27:03.181746]    Is multiple choice: false
+[2025-12-03 11:27:03.193955] ✅ Question finalized with explanation
+[2025-12-03 11:27:03.212026] 📝 Answer found: "A, B"
+[2025-12-03 11:27:03.225867] 🔍 Parsing answer: "A, B"
+[2025-12-03 11:27:03.239557]    Cleaned: "A,B"
+[2025-12-03 11:27:03.254514]    Letters after split: [A, B]
+[2025-12-03 11:27:03.269077]    Processing letter: "A"
+[2025-12-03 11:27:03.284084]    Letter "A" -> index 0
+[2025-12-03 11:27:03.297779]    ✓ Added index 0
+[2025-12-03 11:27:03.312524]    Processing letter: "B"
+[2025-12-03 11:27:03.326712]    Letter "B" -> index 1
+[2025-12-03 11:27:03.343942]    ✓ Added index 1
+[2025-12-03 11:27:03.356119]    Final indices: [0, 1]
+[2025-12-03 11:27:03.373206] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:03.386248]    Text: The IP phones at a customer site do not pick an IP...
+[2025-12-03 11:27:03.398810]    Options count: 5
+[2025-12-03 11:27:03.412514]    Answer string: "A, B"
+[2025-12-03 11:27:03.425717]    Parsed indices: [0, 1]
+[2025-12-03 11:27:03.439159]    Is multiple choice: true
+[2025-12-03 11:27:03.454103] ✅ Question finalized with explanation
+[2025-12-03 11:27:03.469780] 📝 Answer found: "A"
+[2025-12-03 11:27:03.483427] 🔍 Parsing answer: "A"
+[2025-12-03 11:27:03.497740]    Cleaned: "A"
+[2025-12-03 11:27:03.513527]    Letters after split: [A]
+[2025-12-03 11:27:03.534771]    Processing letter: "A"
+[2025-12-03 11:27:03.549120]    Letter "A" -> index 0
+[2025-12-03 11:27:03.563306]    ✓ Added index 0
+[2025-12-03 11:27:03.578955]    Final indices: [0]
+[2025-12-03 11:27:03.594132] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:03.609477]    Text: Which values must be enabled to set up QoS for vid...
+[2025-12-03 11:27:03.626299]    Options count: 4
+[2025-12-03 11:27:03.642535]    Answer string: "A"
+[2025-12-03 11:27:03.659358]    Parsed indices: [0]
+[2025-12-03 11:27:03.673821]    Is multiple choice: false
+[2025-12-03 11:27:03.695566] ✅ Question finalized with explanation
+[2025-12-03 11:27:03.710117] 📝 Answer found: "D"
+[2025-12-03 11:27:03.730647] 🔍 Parsing answer: "D"
+[2025-12-03 11:27:03.743682]    Cleaned: "D"
+[2025-12-03 11:27:03.764509]    Letters after split: [D]
+[2025-12-03 11:27:03.779743]    Processing letter: "D"
+[2025-12-03 11:27:03.790883]    Letter "D" -> index 3
+[2025-12-03 11:27:03.805999]    ✓ Added index 3
+[2025-12-03 11:27:03.820022]    Final indices: [3]
+[2025-12-03 11:27:03.833257] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:03.852974]    Text: Which action is needed to configure ReadOnly SNMPv...
+[2025-12-03 11:27:03.866341]    Options count: 4
+[2025-12-03 11:27:03.879347]    Answer string: "D"
+[2025-12-03 11:27:03.889237]    Parsed indices: [3]
+[2025-12-03 11:27:03.903081]    Is multiple choice: false
+[2025-12-03 11:27:03.916296] ✅ Question finalized with explanation
+[2025-12-03 11:27:03.928838] 📝 Answer found: "C"
+[2025-12-03 11:27:03.947706] 🔍 Parsing answer: "C"
+[2025-12-03 11:27:03.959998]    Cleaned: "C"
+[2025-12-03 11:27:03.976407]    Letters after split: [C]
+[2025-12-03 11:27:03.990973]    Processing letter: "C"
+[2025-12-03 11:27:04.004080]    Letter "C" -> index 2
+[2025-12-03 11:27:04.016608]    ✓ Added index 2
+[2025-12-03 11:27:04.029693]    Final indices: [2]
+[2025-12-03 11:27:04.040617] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:04.055862]    Text: An administrator executes the debug isdn q931 comm...
+[2025-12-03 11:27:04.069069]    Options count: 4
+[2025-12-03 11:27:04.096702]    Answer string: "C"
+[2025-12-03 11:27:04.109568]    Parsed indices: [2]
+[2025-12-03 11:27:04.123051]    Is multiple choice: false
+[2025-12-03 11:27:04.142505] ✅ Question finalized with explanation
+[2025-12-03 11:27:04.156052] 📝 Answer found: "B"
+[2025-12-03 11:27:04.170050] 🔍 Parsing answer: "B"
+[2025-12-03 11:27:04.185063]    Cleaned: "B"
+[2025-12-03 11:27:04.197643]    Letters after split: [B]
+[2025-12-03 11:27:04.219843]    Processing letter: "B"
+[2025-12-03 11:27:04.236219]    Letter "B" -> index 1
+[2025-12-03 11:27:04.248788]    ✓ Added index 1
+[2025-12-03 11:27:04.261820]    Final indices: [1]
+[2025-12-03 11:27:04.273915] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:04.286376]    Text: A collaboration engineer configures Global Dial Pl...
+[2025-12-03 11:27:04.303138]    Options count: 4
+[2025-12-03 11:27:04.315243]    Answer string: "B"
+[2025-12-03 11:27:04.329177]    Parsed indices: [1]
+[2025-12-03 11:27:04.344085]    Is multiple choice: false
+[2025-12-03 11:27:04.356098] ✅ Question finalized with explanation
+[2025-12-03 11:27:04.373037] 📝 Answer found: "A"
+[2025-12-03 11:27:04.384638] 🔍 Parsing answer: "A"
+[2025-12-03 11:27:04.404203]    Cleaned: "A"
+[2025-12-03 11:27:04.418588]    Letters after split: [A]
+[2025-12-03 11:27:04.432930]    Processing letter: "A"
+[2025-12-03 11:27:04.447632]    Letter "A" -> index 0
+[2025-12-03 11:27:04.462417]    ✓ Added index 0
+[2025-12-03 11:27:04.474980]    Final indices: [0]
+[2025-12-03 11:27:04.487529] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:04.505982]    Text: An engineer must configure a new Cisco UCM transla...
+[2025-12-03 11:27:04.523157]    Options count: 4
+[2025-12-03 11:27:04.546093]    Answer string: "A"
+[2025-12-03 11:27:04.563034]    Parsed indices: [0]
+[2025-12-03 11:27:04.575643]    Is multiple choice: false
+[2025-12-03 11:27:04.589554] ✅ Question finalized with explanation
+[2025-12-03 11:27:04.602907] 📝 Answer found: "A, D"
+[2025-12-03 11:27:04.629852] 🔍 Parsing answer: "A, D"
+[2025-12-03 11:27:04.642604]    Cleaned: "A,D"
+[2025-12-03 11:27:04.656770]    Letters after split: [A, D]
+[2025-12-03 11:27:04.674687]    Processing letter: "A"
+[2025-12-03 11:27:04.689215]    Letter "A" -> index 0
+[2025-12-03 11:27:04.704209]    ✓ Added index 0
+[2025-12-03 11:27:04.716532]    Processing letter: "D"
+[2025-12-03 11:27:04.728953]    Letter "D" -> index 3
+[2025-12-03 11:27:04.741090]    ✓ Added index 3
+[2025-12-03 11:27:04.754162]    Final indices: [0, 3]
+[2025-12-03 11:27:04.772911] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:04.784842]    Text: SIP proxies have operations defined in RFC 3261 an...
+[2025-12-03 11:27:04.801689]    Options count: 5
+[2025-12-03 11:27:04.816732]    Answer string: "A, D"
+[2025-12-03 11:27:04.843957]    Parsed indices: [0, 3]
+[2025-12-03 11:27:04.863342]    Is multiple choice: true
+[2025-12-03 11:27:04.883509] ✅ Question finalized with explanation
+[2025-12-03 11:27:04.897845] 📝 Answer found: "D"
+[2025-12-03 11:27:04.920122] 🔍 Parsing answer: "D"
+[2025-12-03 11:27:04.934877]    Cleaned: "D"
+[2025-12-03 11:27:04.948750]    Letters after split: [D]
+[2025-12-03 11:27:04.974717]    Processing letter: "D"
+[2025-12-03 11:27:04.989292]    Letter "D" -> index 3
+[2025-12-03 11:27:05.007374]    ✓ Added index 3
+[2025-12-03 11:27:05.019758]    Final indices: [3]
+[2025-12-03 11:27:05.033989] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:05.047606]    Text: What is a capability of a Cisco Unity Connection s...
+[2025-12-03 11:27:05.061625]    Options count: 4
+[2025-12-03 11:27:05.073904]    Answer string: "D"
+[2025-12-03 11:27:05.087629]    Parsed indices: [3]
+[2025-12-03 11:27:05.104055]    Is multiple choice: false
+[2025-12-03 11:27:05.118534] ✅ Question finalized with explanation
+[2025-12-03 11:27:05.132672] 📝 Answer found: "D"
+[2025-12-03 11:27:05.150257] 🔍 Parsing answer: "D"
+[2025-12-03 11:27:05.163601]    Cleaned: "D"
+[2025-12-03 11:27:05.176221]    Letters after split: [D]
+[2025-12-03 11:27:05.190880]    Processing letter: "D"
+[2025-12-03 11:27:05.202738]    Letter "D" -> index 3
+[2025-12-03 11:27:05.215775]    ✓ Added index 3
+[2025-12-03 11:27:05.232638]    Final indices: [3]
+[2025-12-03 11:27:05.244219] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:05.258587]    Text: A network administrator deleted a user from the LD...
+[2025-12-03 11:27:05.269964]    Options count: 4
+[2025-12-03 11:27:05.286296]    Answer string: "D"
+[2025-12-03 11:27:05.298913]    Parsed indices: [3]
+[2025-12-03 11:27:05.311937]    Is multiple choice: false
+[2025-12-03 11:27:05.337695] ✅ Question finalized with explanation
+[2025-12-03 11:27:05.363028] 📝 Answer found: "B"
+[2025-12-03 11:27:05.374941] 🔍 Parsing answer: "B"
+[2025-12-03 11:27:05.391122]    Cleaned: "B"
+[2025-12-03 11:27:05.402885]    Letters after split: [B]
+[2025-12-03 11:27:05.416976]    Processing letter: "B"
+[2025-12-03 11:27:05.436623]    Letter "B" -> index 1
+[2025-12-03 11:27:05.450691]    ✓ Added index 1
+[2025-12-03 11:27:05.477261]    Final indices: [1]
+[2025-12-03 11:27:05.489378] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:05.507716]    Text: An engineer troubleshoots an outbound call failure...
+[2025-12-03 11:27:05.522495]    Options count: 4
+[2025-12-03 11:27:05.534831]    Answer string: "B"
+[2025-12-03 11:27:05.548733]    Parsed indices: [1]
+[2025-12-03 11:27:05.563956]    Is multiple choice: false
+[2025-12-03 11:27:05.589439] ✅ Question finalized with explanation
+[2025-12-03 11:27:05.606055] 📝 Answer found: "D"
+[2025-12-03 11:27:05.618363] 🔍 Parsing answer: "D"
+[2025-12-03 11:27:05.633490]    Cleaned: "D"
+[2025-12-03 11:27:05.652857]    Letters after split: [D]
+[2025-12-03 11:27:05.669762]    Processing letter: "D"
+[2025-12-03 11:27:05.686382]    Letter "D" -> index 3
+[2025-12-03 11:27:05.707300]    ✓ Added index 3
+[2025-12-03 11:27:05.724429]    Final indices: [3]
+[2025-12-03 11:27:05.737314] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:05.750495]    Text: How does an administrator change the DNS settings ...
+[2025-12-03 11:27:05.763441]    Options count: 4
+[2025-12-03 11:27:05.776214]    Answer string: "D"
+[2025-12-03 11:27:05.802614]    Parsed indices: [3]
+[2025-12-03 11:27:05.817946]    Is multiple choice: false
+[2025-12-03 11:27:05.831088] ✅ Question finalized with explanation
+[2025-12-03 11:27:05.843770] 📝 Answer found: "A"
+[2025-12-03 11:27:05.859499] 🔍 Parsing answer: "A"
+[2025-12-03 11:27:05.873188]    Cleaned: "A"
+[2025-12-03 11:27:05.894163]    Letters after split: [A]
+[2025-12-03 11:27:05.909778]    Processing letter: "A"
+[2025-12-03 11:27:05.922745]    Letter "A" -> index 0
+[2025-12-03 11:27:05.948939]    ✓ Added index 0
+[2025-12-03 11:27:05.962755]    Final indices: [0]
+[2025-12-03 11:27:05.975870] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:05.987823]    Text: An administrator configures Cisco UCM to use UDP f...
+[2025-12-03 11:27:06.002128]    Options count: 4
+[2025-12-03 11:27:06.014319]    Answer string: "A"
+[2025-12-03 11:27:06.026370]    Parsed indices: [0]
+[2025-12-03 11:27:06.040783]    Is multiple choice: false
+[2025-12-03 11:27:06.056051] ✅ Question finalized with explanation
+[2025-12-03 11:27:06.068762] 📝 Answer found: "D"
+[2025-12-03 11:27:06.081767] 🔍 Parsing answer: "D"
+[2025-12-03 11:27:06.098823]    Cleaned: "D"
+[2025-12-03 11:27:06.111148]    Letters after split: [D]
+[2025-12-03 11:27:06.124115]    Processing letter: "D"
+[2025-12-03 11:27:06.135087]    Letter "D" -> index 3
+[2025-12-03 11:27:06.149815]    ✓ Added index 3
+[2025-12-03 11:27:06.162183]    Final indices: [3]
+[2025-12-03 11:27:06.174097] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:06.187840]    Text: Refer to the exhibit. An administrator is asked to...
+[2025-12-03 11:27:06.200410]    Options count: 4
+[2025-12-03 11:27:06.214211]    Answer string: "D"
+[2025-12-03 11:27:06.229571]    Parsed indices: [3]
+[2025-12-03 11:27:06.243696]    Is multiple choice: false
+[2025-12-03 11:27:06.271431] 📝 Answer found: "D"
+[2025-12-03 11:27:06.284934] 🔍 Parsing answer: "D"
+[2025-12-03 11:27:06.296562]    Cleaned: "D"
+[2025-12-03 11:27:06.312575]    Letters after split: [D]
+[2025-12-03 11:27:06.325674]    Processing letter: "D"
+[2025-12-03 11:27:06.337468]    Letter "D" -> index 3
+[2025-12-03 11:27:06.350860]    ✓ Added index 3
+[2025-12-03 11:27:06.362796]    Final indices: [3]
+[2025-12-03 11:27:06.379397] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:06.399592]    Text: Refer to the exhibit. An engineer configured NTP o...
+[2025-12-03 11:27:06.418690]    Options count: 4
+[2025-12-03 11:27:06.432825]    Answer string: "D"
+[2025-12-03 11:27:06.456049]    Parsed indices: [3]
+[2025-12-03 11:27:06.471304]    Is multiple choice: false
+[2025-12-03 11:27:06.492350] ✅ Question finalized with explanation
+[2025-12-03 11:27:06.506041] 📝 Answer found: "B"
+[2025-12-03 11:27:06.519980] 🔍 Parsing answer: "B"
+[2025-12-03 11:27:06.534937]    Cleaned: "B"
+[2025-12-03 11:27:06.548900]    Letters after split: [B]
+[2025-12-03 11:27:06.573191]    Processing letter: "B"
+[2025-12-03 11:27:06.584876]    Letter "B" -> index 1
+[2025-12-03 11:27:06.597497]    ✓ Added index 1
+[2025-12-03 11:27:06.609948]    Final indices: [1]
+[2025-12-03 11:27:06.623088] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:06.636576]    Text: Cisco UCM delays routing of a call during digit an...
+[2025-12-03 11:27:06.650496]    Options count: 4
+[2025-12-03 11:27:06.663017]    Answer string: "B"
+[2025-12-03 11:27:06.678086]    Parsed indices: [1]
+[2025-12-03 11:27:06.697041]    Is multiple choice: false
+[2025-12-03 11:27:06.709628] ✅ Question finalized with explanation
+[2025-12-03 11:27:06.722873] 📝 Answer found: "D"
+[2025-12-03 11:27:06.734646] 🔍 Parsing answer: "D"
+[2025-12-03 11:27:06.747936]    Cleaned: "D"
+[2025-12-03 11:27:06.762829]    Letters after split: [D]
+[2025-12-03 11:27:06.778491]    Processing letter: "D"
+[2025-12-03 11:27:06.790776]    Letter "D" -> index 3
+[2025-12-03 11:27:06.804116]    ✓ Added index 3
+[2025-12-03 11:27:06.818001]    Final indices: [3]
+[2025-12-03 11:27:06.829479] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:06.842558]    Text: Refer to the exhibit. An engineer must provide a l...
+[2025-12-03 11:27:06.856084]    Options count: 4
+[2025-12-03 11:27:06.873091]    Answer string: "D"
+[2025-12-03 11:27:06.884840]    Parsed indices: [3]
+[2025-12-03 11:27:06.897772]    Is multiple choice: false
+[2025-12-03 11:27:06.910996] 📝 Answer found: "A"
+[2025-12-03 11:27:06.924234] 🔍 Parsing answer: "A"
+[2025-12-03 11:27:06.937634]    Cleaned: "A"
+[2025-12-03 11:27:06.952371]    Letters after split: [A]
+[2025-12-03 11:27:06.965376]    Processing letter: "A"
+[2025-12-03 11:27:06.979399]    Letter "A" -> index 0
+[2025-12-03 11:27:06.996127]    ✓ Added index 0
+[2025-12-03 11:27:07.009797]    Final indices: [0]
+[2025-12-03 11:27:07.022772] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:07.038576]    Text: Refer to the exhibit. Endpoint A calls endpoint B....
+[2025-12-03 11:27:07.053014]    Options count: 4
+[2025-12-03 11:27:07.068601]    Answer string: "A"
+[2025-12-03 11:27:07.083630]    Parsed indices: [0]
+[2025-12-03 11:27:07.116314]    Is multiple choice: false
+[2025-12-03 11:27:07.128515] 📝 Answer found: "C"
+[2025-12-03 11:27:07.142465] 🔍 Parsing answer: "C"
+[2025-12-03 11:27:07.154305]    Cleaned: "C"
+[2025-12-03 11:27:07.167995]    Letters after split: [C]
+[2025-12-03 11:27:07.181758]    Processing letter: "C"
+[2025-12-03 11:27:07.197581]    Letter "C" -> index 2
+[2025-12-03 11:27:07.211409]    ✓ Added index 2
+[2025-12-03 11:27:07.224860]    Final indices: [2]
+[2025-12-03 11:27:07.242365] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:07.256223]    Text: Refer to the exhibit. An engineer must configure D...
+[2025-12-03 11:27:07.281631]    Options count: 4
+[2025-12-03 11:27:07.293937]    Answer string: "C"
+[2025-12-03 11:27:07.308375]    Parsed indices: [2]
+[2025-12-03 11:27:07.323005]    Is multiple choice: false
+[2025-12-03 11:27:07.335387] ✅ Question finalized with explanation
+[2025-12-03 11:27:07.359861] 📝 Answer found: "A, E"
+[2025-12-03 11:27:07.372948] 🔍 Parsing answer: "A, E"
+[2025-12-03 11:27:07.386132]    Cleaned: "A,E"
+[2025-12-03 11:27:07.398479]    Letters after split: [A, E]
+[2025-12-03 11:27:07.411016]    Processing letter: "A"
+[2025-12-03 11:27:07.423227]    Letter "A" -> index 0
+[2025-12-03 11:27:07.440558]    ✓ Added index 0
+[2025-12-03 11:27:07.465520]    Processing letter: "E"
+[2025-12-03 11:27:07.478307]    Letter "E" -> index 4
+[2025-12-03 11:27:07.490909]    ✓ Added index 4
+[2025-12-03 11:27:07.516419]    Final indices: [0, 4]
+[2025-12-03 11:27:07.530362] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:07.545353]    Text: What are two QoS requirements for VoIP traffic? (C...
+[2025-12-03 11:27:07.564349]    Options count: 5
+[2025-12-03 11:27:07.577754]    Answer string: "A, E"
+[2025-12-03 11:27:07.590846]    Parsed indices: [0, 4]
+[2025-12-03 11:27:07.605963]    Is multiple choice: true
+[2025-12-03 11:27:07.619978] ✅ Question finalized with explanation
+[2025-12-03 11:27:07.631618] 📝 Answer found: "B"
+[2025-12-03 11:27:07.646664] 🔍 Parsing answer: "B"
+[2025-12-03 11:27:07.659962]    Cleaned: "B"
+[2025-12-03 11:27:07.673208]    Letters after split: [B]
+[2025-12-03 11:27:07.686520]    Processing letter: "B"
+[2025-12-03 11:27:07.699868]    Letter "B" -> index 1
+[2025-12-03 11:27:07.713724]    ✓ Added index 1
+[2025-12-03 11:27:07.726122]    Final indices: [1]
+[2025-12-03 11:27:07.740989] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:07.759795]    Text: An administrator has been asked to implement toll ...
+[2025-12-03 11:27:07.776179]    Options count: 4
+[2025-12-03 11:27:07.789403]    Answer string: "B"
+[2025-12-03 11:27:07.802615]    Parsed indices: [1]
+[2025-12-03 11:27:07.817905]    Is multiple choice: false
+[2025-12-03 11:27:07.833647] ✅ Question finalized with explanation
+[2025-12-03 11:27:07.847140] 📝 Answer found: "D"
+[2025-12-03 11:27:07.861061] 🔍 Parsing answer: "D"
+[2025-12-03 11:27:07.873259]    Cleaned: "D"
+[2025-12-03 11:27:07.893599]    Letters after split: [D]
+[2025-12-03 11:27:07.906038]    Processing letter: "D"
+[2025-12-03 11:27:07.919721]    Letter "D" -> index 3
+[2025-12-03 11:27:07.935111]    ✓ Added index 3
+[2025-12-03 11:27:07.955941]    Final indices: [3]
+[2025-12-03 11:27:07.979486] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:07.993576]    Text: Which type of input is required when configuring a...
+[2025-12-03 11:27:08.014625]    Options count: 4
+[2025-12-03 11:27:08.029689]    Answer string: "D"
+[2025-12-03 11:27:08.045543]    Parsed indices: [3]
+[2025-12-03 11:27:08.062237]    Is multiple choice: false
+[2025-12-03 11:27:08.087652] ✅ Question finalized with explanation
+[2025-12-03 11:27:08.106025] 📝 Answer found: "B"
+[2025-12-03 11:27:08.126166] 🔍 Parsing answer: "B"
+[2025-12-03 11:27:08.142289]    Cleaned: "B"
+[2025-12-03 11:27:08.156207]    Letters after split: [B]
+[2025-12-03 11:27:08.171038]    Processing letter: "B"
+[2025-12-03 11:27:08.186242]    Letter "B" -> index 1
+[2025-12-03 11:27:08.201385]    ✓ Added index 1
+[2025-12-03 11:27:08.215414]    Final indices: [1]
+[2025-12-03 11:27:08.232428] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:08.246583]    Text: Which Webex Control Hub feature allows customers t...
+[2025-12-03 11:27:08.261885]    Options count: 4
+[2025-12-03 11:27:08.276575]    Answer string: "B"
+[2025-12-03 11:27:08.292665]    Parsed indices: [1]
+[2025-12-03 11:27:08.306081]    Is multiple choice: false
+[2025-12-03 11:27:08.339667] ✅ Question finalized with explanation
+[2025-12-03 11:27:08.358387] 📝 Answer found: "B"
+[2025-12-03 11:27:08.371771] 🔍 Parsing answer: "B"
+[2025-12-03 11:27:08.383114]    Cleaned: "B"
+[2025-12-03 11:27:08.396480]    Letters after split: [B]
+[2025-12-03 11:27:08.408547]    Processing letter: "B"
+[2025-12-03 11:27:08.422952]    Letter "B" -> index 1
+[2025-12-03 11:27:08.459876]    ✓ Added index 1
+[2025-12-03 11:27:08.472974]    Final indices: [1]
+[2025-12-03 11:27:08.486311] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:08.502213]    Text: In which location does an administrator look to de...
+[2025-12-03 11:27:08.517898]    Options count: 4
+[2025-12-03 11:27:08.530841]    Answer string: "B"
+[2025-12-03 11:27:08.549011]    Parsed indices: [1]
+[2025-12-03 11:27:08.563543]    Is multiple choice: false
+[2025-12-03 11:27:08.579450] ✅ Question finalized with explanation
+[2025-12-03 11:27:08.595810] 📝 Answer found: "B"
+[2025-12-03 11:27:08.609712] 🔍 Parsing answer: "B"
+[2025-12-03 11:27:08.623200]    Cleaned: "B"
+[2025-12-03 11:27:08.637485]    Letters after split: [B]
+[2025-12-03 11:27:08.652192]    Processing letter: "B"
+[2025-12-03 11:27:08.681639]    Letter "B" -> index 1
+[2025-12-03 11:27:08.695698]    ✓ Added index 1
+[2025-12-03 11:27:08.709811]    Final indices: [1]
+[2025-12-03 11:27:08.724342] ✅ Question created immediately after Answer:
+[2025-12-03 11:27:08.737882]    Text: Cisco Prime Collaboration Manager is using Cisco D...
+[2025-12-03 11:27:08.754330]    Options count: 4
+[2025-12-03 11:27:08.769806]    Answer string: "B"
+[2025-12-03 11:27:08.786369]    Parsed indices: [1]
+[2025-12-03 11:27:08.800583]    Is multiple choice: false
+[2025-12-03 11:27:08.816326] ✅ Question finalized with explanation
+[2025-12-03 11:27:08.831400] ========== FIN DU PARSING ==========
+[2025-12-03 11:27:08.844049] Total questions parsed: 109
+[2025-12-03 11:27:08.857344] Questions à choix multiples: 19
+[2025-12-03 11:27:08.874829] Questions à choix unique: 90

@@ -1,0 +1,1348 @@
+Question #1 (Topic: CCNP)
+
+Refer to the exhibit. Calls to Cisco Unity Connection are failing across Cisco Unified Border Element when callers try to select a menu prompt. Why is this happening and how is it fixed?
+
+A. Cisco Unity Connection is configured on G.729 only. Cisco Unity Connection must be reconfigured to support iLBC.
+B. Cisco Unified Border Element is not sending any support for DTMF. DTMF configuration must be added to the appropriate dial peer.
+C. The Cisco Unity Connection Call Handler is configured for a "Release to Switch" transfer type. Transfers must be disabled for the Cisco Unity Connection Call Handler.
+D. Cisco Unified Border Element is sending the incorrect media IP address. The IP address of the loopback interface must be advertised in the SDP.
+
+Answer: B
+
+Reference: This issue is likely due to a mismatch in DTMF support between the Cisco Unified Border Element (CUBE) and Cisco Unity Connection. To address this, DTMF configuration should be added to the appropriate dial peer on the CUBE, allowing DTMF tones to be transmitted correctly, which is essential for navigating menu prompts in Unity Connection.
+
+Question #2 (Topic: CCNP)
+
+Endpoint A is attempting to call endpoint B. Endpoint A only supports G.711ulaw with a packetization rate of 20 ms, and endpoint B supports packetization rate of 30 ms for G.711ulaw. Which two media resources are allocated to normalize packetization rates through transrating? (Choose two.)
+
+A. hardware transcoder on Cisco IOS Software
+B. software MTP on Cisco IOS Software
+C. software transcoder on Cisco UCM
+D. hardware MTP on Cisco IOS Software
+E. software MTP on Cisco UCM
+
+Answer: A,C
+
+Reference: In Cisco UCM, using a hardware transcoder on Cisco IOS or a software transcoder on Cisco UCM provides support for transrating, allowing calls with different packetization rates (e.g., 20 ms and 30 ms) to be normalized for seamless communication.
+
+Question #3 (Topic: CCNP)
+
+Refer to the exhibit. An administrator configured a codec preference list with G.722 and ILBC codecs. Which change must the administrator make in the dial-peer section of the configuration to use this list?
+
+A. add session codec 20
+B. add voice-codecs 20
+C. add voice-class codec 20
+D. add codec preference 20
+
+Answer: C
+
+Reference: To apply the codec preference list configured under voice class codec 20, the administrator must use the command voice-class codec 20 in the dial-peer configuration. This command associates the codec preference list with the dial-peer, enabling the codecs in the specified order (G.722 and iLBC in this case).
+
+Question #4 (Topic: CCNP)
+
+Which DSCP value is used when an administrator configures marking for best effort traffic?
+
+A. 0
+B. 8
+C. 10
+D. 16
+
+Answer: A
+
+Reference: The DSCP value 0 is used for marking best effort traffic, which is the default marking for unprioritized traffic in a network.
+
+Question #5 (Topic: CCNP)
+
+An administrator is configuring LDAP for Cisco UCM with Active Directory integration. A customer has requested to use "ipphone" instead of "telephoneNumber" as the phone number attribute. Where does the administrator specify this attribute mapping in Cisco UCM?
+
+A. LDAP Authentication
+B. LDAP Custom Filter
+C. LDAP Directory user fields
+D. LDAP Directory custom user fields
+
+Answer: D
+
+Reference: In Cisco UCM, the LDAP Directory custom user fields allow mapping custom attributes like "ipphone" for integration with an Active Directory. This ensures the desired phone number attribute is synchronized correctly.
+
+Question #6 (Topic: CCNP)
+
+To provide high-quality voice and take advantage of the full voice feature set, which two access layer switches provide support? (Choose two.)
+
+A. Use 802.1Q trunking and 802.1p for proper treatment of Layer 2 CoS packet marking on ports with phones connected.
+B. Map audio and video streams of video calls (AF41 and AF42) to a class-based queue with weighted random early detection.
+C. Implement IP RTP header compression on the serial interface to reduce the bandwidth required per voice call on point-to-point links.
+D. Deploy RSVP to improve VoIP QoS only where it can have a positive impact on quality and functionality where there is limited bandwidth and frequent network congestion.
+E. Use multiple egress queues to provide priority queuing of RTP voice packet streams and the ability to classify or reclassify traffic and establish a network trust boundary.
+
+Answer: A,E
+
+Reference: 802.1Q trunking with 802.1p for Layer 2 CoS and multiple egress queues provide priority queuing and classification of RTP voice packet streams, enhancing voice quality by enabling better traffic prioritization.
+
+Question #7 (Topic: CCNP)
+
+Refer to the exhibit. An administrator deploys Mobile and Remote Access for Jabber and discovers that Jabber for Windows does not register to Cisco UCM while outside of the office. What is a cause of this issue?
+
+A. Server 4.2.2.2 is not a valid DNS server.
+B. The DNS record type should be changed from SRV to A.
+C. The DNS record should be created for _cisco-uds._tcp.example.com.
+D. The DNS record should be changed from _collab-edge._tcp.example.com to _collab-edge._tls.example.com.
+
+Answer: D
+
+Reference: The DNS SRV record for Mobile and Remote Access (MRA) should use _collab-edge._tls.example.com rather than _collab-edge._tcp.example.com to support secure TLS connections. This change is necessary for Jabber clients to connect securely while outside the office.
+
+Question #8 (Topic: CCNP)
+
+An administrator must manipulate a number when a specific criterion is met. If this happens, the administrator wants to route the call again based on the new information to send the call to the correct destination. How must the administrator archive this function in the Cisco UCM?
+
+A. Use a route pattern with a partition inside.
+B. Use a translation pattern with a CSS inside.
+C. Set up a calling search space together with the route pattern to manipulate the call before the gateway.
+D. Set up a route pattern to manipulate numbers without sending the call directly to a gateway.
+
+Answer: B
+
+Reference: Translation patterns with a Calling Search Space (CSS) in Cisco UCM allow manipulation of numbers and re-routing based on updated information, enabling calls to be directed to the appropriate destination.
+
+Question #9 (Topic: CCNP)
+
+DRAG & DROP - Q9: In Cisco UCM, an engineer at a company must configure a calling-party transformation that has these requirements: • A caller with an external phone number mask of 5555 must be matched. • After the mask is matched, the first seven digits of the company's caller ID 123555 must be added. • The final number to be sent must be the caller ID and the external phone number mask (123-555-5555). Drag and drop the values from the left onto the corresponding settings on the right.
+
+A. Voir référence pour les détails
+
+Answer: A
+
+Reference:  +------------------------------------------------+---------+ | Setting                                        | Value   | +------------------------------------------------+---------+ | Pattern                                        | 5555    | +------------------------------------------------+---------+ | Use Calling Party’s External Phone Number Mask | Checked | +------------------------------------------------+---------+ | Discard Digits Instructions                    | None    | +------------------------------------------------+---------+ | Prefix Digits                                  | 123555  | +------------------------------------------------+---------+ The settings above meet the requirements by specifying the pattern to match the external phone number mask (5555), enabling the use of the external phone number mask, and adding the prefix "123555" to create the correct caller ID format. https://www.cisco.com/c/en/us/support/docs/unified-communications/ucm-transformation-patterns.html Reference: Configuration of a calling-party transformation using Cisco UCM to prepend the caller ID with a set number of digits and external phone number mask enables proper formatting of outgoing caller ID information.
+
+Question #10 (Topic: CCNP)
+
+Which capability does Cisco Expressway provide in a Cisco collaboration infrastructure?
+
+A. survivable remote site telephony
+B. secure firewall and NAT traversal for endpoints
+C. MGCP gateway registration
+D. customer interaction management services
+
+Answer: B
+
+Reference: Cisco Expressway provides secure firewall and NAT traversal for endpoints, allowing seamless communication between internal and external devices across firewalls.
+
+Question #11 (Topic: CCNP)
+
+A user dials 9011841234567 to reach Vietnam. Which steps send the call to the PSTN provider as 011841234567?
+
+A. in the Calling Party Transformation Patterns section, configure the Pattern as 9.011841234567 configure the Discard Digits as Predot 10-10-Dialing
+B. in the Calling Party Transformation Pattern Configuration section, configure the Pattern as 9.011841234567 configure the Discard Digits as Predot
+C. in the Called Party Transformation Patterns section, configure the Pattern as 9.011841234567 configure the Discard Digits as Predot
+D. in the Called Party Transformation Pattern Configuration section, configure the Pattern as 9.011841234567 configure the Discard Digits as Predot 10-10-Dialing
+
+Answer: D
+
+Reference: In Cisco UCM, configuring the Called Party Transformation Patterns with Pattern: 9.011841234567 and Discard Digits as Predot allows the system to remove the "9" before sending the call to the PSTN as 011841234567.
+
+Question #12 (Topic: CCNP)
+
+Which two steps are required for bulk configuration transactions on the Cisco UCM database utilizing BAT? (Choose two.)
+
+A. A data file in Extensible Markup Language format must be uploaded to Cisco UCM.
+B. A data file in Abstract Syntax Notation One format must be uploaded to Cisco UCM.
+C. A device template must be created in Cisco UCM.
+D. A server template must be created in Cisco UCM.
+E. A data file in comma-separated values format must be uploaded to Cisco UCM.
+
+Answer: C,E
+
+Reference: In Cisco UCM's Bulk Administration Tool (BAT), creating a device template and uploading a CSV file allows for efficient bulk configuration. The CSV file contains data for batch processing.
+
+Question #13 (Topic: CCNP)
+
+User A calls user B. The call gets connected, but the quality is bad. What are two reasons for this issue? (Choose two.)
+
+A. no region relationship
+B. incorrect QoS
+C. network congestion
+D. incompatible codec
+E. incorrect partition
+
+Answer: B,C
+
+Reference: Poor call quality can result from network congestion and incorrect QoS settings. Network congestion impacts bandwidth, while QoS ensures voice traffic receives priority.
+
+Question #14 (Topic: CCNP)
+
+An administrator is in the process of moving Cisco Unity Connection mailboxes between mailbox stores. The administrator notices that some mailboxes have active Message Waiting Indicators. What happens to these mailboxes when they are moved?
+
+A. If the source and target mailbox store are not disabled, MWI status is not retained
+B. The move will fail if MWI status is active.
+C. Moving the mailboxes from one store to another fails if MWI is turned on.
+D. The MWI status is retained after a mailbox is moved from one store to another.
+
+Answer: D
+
+Reference: MWI status is retained when moving Cisco Unity Connection mailboxes between mailbox stores, preserving message indicators across storage locations.
+
+Question #15 (Topic: CCNP)
+
+What is a Cisco Webex Calling location?
+
+A. in an organization, a division with a common PSTN connection
+B. division of an organization used to set calling permissions
+C. in an organization, a division with common audio and video codecs
+D. division of an organization used by Call Admission Control
+
+Answer: A
+
+Reference: In Cisco Webex Calling, a location represents a division within an organization sharing a common PSTN connection. This structure facilitates call routing and management by location.
+
+Question #16 (Topic: CCNP)
+
+An engineer must deploy the Cisco Webex app to a Windows Virtual Desktop Infrastructure environment that has a roaming database named spark_roaming_store.db stored in a user's AppData\Roaming directory. Which two command-line arguments must be used when running the installer? (Choose two.)
+
+A. ALLUSERS=0
+B. ALLUSERS=1
+C. ROAMINGENABLED=1
+D. ENABLEVDI=1
+E. ENABLEVDI=2
+
+Answer: B,C
+
+Reference: ALLUSERS=1 installs the Cisco Webex app for all users, and ROAMINGENABLED=1 ensures the roaming database is stored in a user's AppData for compatibility with virtual environments.
+
+Question #17 (Topic: CCNP)
+
+An engineer must create a route pattern for a SIP trunk with the pattern named Unity_Con_SIP_Trunk and a voicemail pilot number 8000/<None> in Cisco Unity Connection. Which value must the engineer enter for the Gateway/Route List field?
+
+A. 8000/<None>
+B. SIP_Trunk_Route_Group
+C. Unity_Con_SIP_Trunk
+D. SIP_Trunk_Route_List
+
+Answer: C
+
+Reference: To configure the Unity_Con_SIP_Trunk pattern, the engineer should enter Unity_Con_SIP_Trunk in the Gateway/Route List field, linking the pattern with the desired SIP trunk.
+
+Question #18 (Topic: CCNP)
+
+Which two recommendations are made to optimize Cisco UCM configuration to reduce the number of toll fraud incidents in an organization? (Choose two.)
+
+A. Classify all route patterns as on-net and prohibit on-net to on-net call transfers in Cisco UCM service parameters.
+B. Inbound CSS on any gateway typically should have access to internal destinations only and not PSTN destinations.
+C. Classify all route patterns as on-net or off-net and prohibit off-net to off-net call transfers in Cisco UCM service parameters.
+D. Classify all route patterns as off-net and prohibit off-net to off-net call transfers in Cisco UCM service parameters.
+E. Inbound CSS on any gateway typically should have access to internal destinations and PSTN destinations.
+
+Answer: B,C
+
+Reference: To reduce toll fraud, it is recommended that inbound CSS on any gateway restricts access to internal destinations only, and route patterns should prohibit off-net to off-net call transfers.
+
+Question #19 (Topic: CCNP)
+
+An engineer is trying to implement a new IP phone system in a company. The phones connected to the internal network are reporting a status of "unknown." There is no firewall between the Cisco UCM and the phones. What is a possible reason for the "unknown" status?
+
+A. DHCP option 150 is not set up correctly.
+B. The IP phone management service is not enabled under Services.
+C. DNS is not enabled for the phones.
+D. Cisco Discovery Protocol is not enabled, and ping sweep is enabled.
+
+Answer: A
+
+Reference: If DHCP option 150 is not set up correctly, IP phones cannot locate Cisco UCM, which may result in phones showing an "unknown" status.
+
+Question #20 (Topic: CCNP)
+
+Refer to the exhibit. An engineer is configuring class of control for a user in Cisco UCM. Which change will ensure that the user is unable to call 2143?
+
+A. change line CSS to only contain Partition_B
+B. change line partition to Partition_A
+C. set the user's line CSS to <None>
+D. set the user's device CSS to <None>
+
+Answer: A
+
+Reference: To ensure that the user cannot call 2143, changing the line CSS to only include Partition_B will prevent access to the route pattern in Partition_A, which blocks the call. This adjustment leverages Cisco's Class of Service mechanism to control call permissions effectively.
+
+Question #21 (Topic: CCNP)
+
+An engineer configures a SIP trunk for MWI between a Cisco UCM cluster and Cisco Unity Connection. The Cisco UCM cluster fails to receive the SIP notify messages. Which two SIP trunk settings resolve this issue? (Choose two.)
+
+A. accept out-of-dialog refer
+B. accept unsolicited notification
+C. transmit security status
+D. allow changing header
+E. accept out-of-band notification
+
+Answer: B,D
+
+Reference: Enabling Accept Unsolicited Notification and Allow Changing Header on the SIP trunk will allow Cisco UCM to receive SIP NOTIFY messages for MWI from Unity Connection.
+
+Question #22 (Topic: CCNP)
+
+An engineer must deploy the Cisco Webex app to a shared Windows Virtual Desktop Infrastructure environment in the C:\Program Files folder. Which command line argument must be run when running the installer?
+
+A. ALLUSERS=1
+B. ENABLEVDI=2
+C. INSTALLVIV=2
+D. ROAMINGENABLED=1
+
+Answer: A
+
+Reference: The ALLUSERS=1 command installs Cisco Webex for all users in a shared Virtual Desktop Infrastructure, placing the app in the C:\Program Files directory.
+
+Question #23 (Topic: CCNP)
+
+An engineer must help a customer's administrator to set QoS options for the cluster. What are two QoS settings on the Cisco UCM server? (Choose two.)
+
+A. The option "DSCP for Video" sets the DSCP value for all types of video to the same value.
+B. Have the option to set the DSCP values for "video calls", "audio portion of the video calls", and "immediate video calls" separately.
+C. Audio calls and the audio portion of video calls are tagged with DSCP value 46.
+D. Configure the clusterwide QoS parameters in the Enterprise Parameter section on the Cisco UCM publisher.
+E. Configure the clusterwide QoS parameters in the Cisco CallManager Service Parameter section on any nodes within the Cisco UCM cluster.
+
+Answer: B,D
+
+Reference: In Cisco UCM, separate DSCP values can be set for video calls and audio/video portions, and clusterwide QoS parameters are configured in the Enterprise Parameter section on the Cisco UCM publisher.
+
+Question #24 (Topic: CCNP)
+
+Refer to the exhibit. Cisco Unified Border Element is attempting to establish a call with Subscriber 1, but the call fails. Cisco Unified Border Element then retries the same call with Subscriber 2, and the call proceeds normally. Which action resolves the issue?
+
+A. Verify that the PSTN Access checkbox is enabled.
+B. Verify that the Run On All Active Unified CM Nodes checkbox is enabled.
+C. Verify that the Significant Digits field for Inbound Calls is set to All.
+D. Verify that the correct calling search space is selected for the Inbound Calls section.
+
+Answer: B
+
+Reference: L'exhibit montre que le Cisco Unified Border Element (CUBE) tente initialement de router l'appel vers le Subscriber 1, qui renvoie une réponse 503 Service Unavailable, indiquant qu'il ne peut pas traiter la requête. L'appel est ensuite acheminé avec succès vers le Subscriber 2. Pour garantir que les appels peuvent être routés vers n'importe quel abonné disponible sans intervention manuelle, il est nécessaire d'activer la case "Run On All Active Unified CM Nodes". Cette option permet à Cisco UCM de distribuer les appels sur tous les nœuds actifs, améliorant ainsi la redondance et la répartition de la charge.
+
+Question #25 (Topic: CCNP)
+
+A company wants to enable secure communications with remote users. Which statement describes the functions of Expressway-E devices in the Cisco collaboration architecture?
+
+A. Expressway-E supports video calls and IM and Presence federation, whereas Cisco Unified Border Element provides only voice calls functionality.
+B. Expressway-E supports voice calls, video calls, and IM and Presence federation, whereas Cisco Unified Border Element provides only voice and video calls functionality.
+C. Expressway-E supports voice calls, video calls, and IM and Presence federation, whereas Cisco Unified Border Element provides only voice calls and IM and Presence federation functionality.
+D. Expressway-E supports video calls and IM and Presence federation, whereas Cisco Unified Border Element provides only voice calls functionality.
+
+Answer: B
+
+Reference: Expressway-E supports voice, video, and IM and Presence federation, allowing for secure communications, while Cisco UBE provides voice and video functionality.
+
+Question #26 (Topic: CCNP)
+
+How are E.164 called-party numbers normalized on a globalized call-routing environment in Cisco UCM?
+
+A. Normalization is not required.
+B. Call ingress must be normalized before the call being routed.
+C. Normalization is achieved by setting up calling search spaces and partitions at the SIP trunks for PSTN connection.
+D. Normalization is achieved by stripping or translating the called numbers to internally used directory numbers.
+
+Answer: B
+
+Reference: In a globalized call-routing environment, normalization occurs during call ingress to format E.164 numbers before further routing.
+
+Question #27 (Topic: CCNP)
+
+An administrator troubleshoots call flows and suspects that there are issues with the dial plan. Which tool enables a quick analysis of the dial plan and provides call flows of dialed digits?
+
+A. Dial Plan Analyzer
+B. Digit Analysis Analyzer
+C. Dialed Number Analyzer
+D. Cisco Dial Plan Analyzer
+
+Answer: C
+
+Reference: The Dialed Number Analyzer is a tool in Cisco UCM that enables quick analysis of the dial plan and call flows, aiding in troubleshooting dial plan issues.
+
+Question #28 (Topic: CCNP)
+
+Which option in Cisco Webex Calling must be used to configure a forwarding option when a call exceeds a certain number of rings?
+
+A. When no answer
+B. Call Forward No Answer
+C. When not reachable
+D. Call Forwarding When Not Reachable
+
+Answer: B
+
+Reference: In Cisco Webex Calling, Call Forward No Answer is the option that configures forwarding when a call exceeds a certain number of rings.
+
+Question #29 (Topic: CCNP)
+
+A Cisco IP Phone 7841 that is registered to a Cisco UCM with default configuration receives a call setup message. Which codec is negotiated when the SDP offer includes this line of text? m=audio 49181 RTP/AVP 0 8 97
+
+A. G.722
+B. G.711alaw
+C. G.711ulaw
+D. iLBC
+
+Answer: C
+
+Reference: The codec G.711ulaw is selected when SDP offers include RTP/AVP 0, which corresponds to the G.711ulaw codec in Cisco UCM configurations.
+
+Question #30 (Topic: CCNP)
+
+Refer to the exhibit. Which codec should an engineer select for a call made between "Dallas-REG" & "Austin-REG"?
+
+A. OPUS
+B. G.729
+C. MP4A-LATM
+D. G.711
+
+Answer: B
+
+Reference: D’après l’exhibit, la relation de région entre Dallas-REG et Austin-REG utilise le codec par défaut du système avec un débit audio maximum de 24 kbps pour les appels audio. Le codec G.729 correspond à cette exigence de bande passante, puisqu'il est couramment utilisé pour les connexions à faible débit avec une qualité acceptable, contrairement aux codecs tels que G.711 qui nécessitent plus de bande passante.
+
+Question #31 (Topic: CCNP)
+
+Users dial a 9 before a 10-digit phone number to make an off-net call. All 11 digits are sent to the Cisco Unified Border Element before going out to the PSTN. The PSTN provider accepts only 10 digits. Which configuration is needed on the Cisco Unified Border Element for calls to be successful?
+
+A. voice translation-rule 1 /rule 1 ^9........../ /
+B. voice translation-rule 1 /rule 1 ^9/ /
+C. voice translation-rule 1 /rule 1 ^9........../
+D. voice translation-rule 1 /rule 1 ^9.#/ /
+
+Answer: B
+
+Reference: The voice translation-rule configuration with rule 1 ^9/ removes the leading "9" before sending the call to the PSTN, which only accepts 10 digits.
+
+Question #32 (Topic: CCNP)
+
+An engineer is configuring a Cisco IOS XE gateway to join three callers together in the same conversation. Which IOS XE media resource must the engineer configure to accomplish this goal?
+
+A. IOS XE Hardware Transcoder
+B. IOS XE Hardware Conference Bridge
+C. IOS XE Hardware MTP
+D. IOS XE Software MTP
+
+Answer: B
+
+Reference: IOS XE Hardware Conference Bridge is configured to join multiple callers in a conversation, enabling conferencing capabilities on Cisco IOS XE gateways.
+
+Question #33 (Topic: CCNP)
+
+Why is an end user's PC device not included in a QoS trust boundary?
+
+A. The end user may incorrectly tag their traffic to be prioritized over other network traffic.
+B. There is no reason not to include an end user’s PC device in a QoS trust boundary.
+C. The end user could incorrectly tag their traffic to advertise their PC as a default gateway.
+D. The end user could incorrectly tag their traffic to bypass firewalls.
+
+Answer: A
+
+Reference: End users may incorrectly prioritize traffic from their PCs, leading to unintended QoS disruptions. Excluding end-user devices from the QoS trust boundary prevents these issues.
+
+Question #34 (Topic: CCNP)
+
+DRAG & DROP - Q34: According to the QoS Baseline Model, drag and drop the applications from the left onto the Per-Hop Behavior values on the right.
+
+A. Voir référence pour les détails
+
+Answer: A
+
+Reference:  Here’s the correct mapping based on the QoS Baseline Model: Application	Per-Hop Behavior (PHB) Voice	EF Interactive Video	AF41 Bulk Data	AF11 Call-Signaling	AF31/CS3 Network Management	CS2 Ces valeurs QoS sont attribuées pour garantir la priorité correcte des applications sensibles à la latence, comme la voix (EF pour Expedited Forwarding) et la vidéo interactive (AF41 pour Assured Forwarding). Les applications nécessitant une moindre priorité, comme la gestion du réseau et les transferts de données en masse, se voient assigner des valeurs inférieures.
+
+Question #35 (Topic: CCNP)
+
+What are two requirements for deploying Directory Connector in Cisco Webex? (Choose two.)
+
+A. Support for TLS 1.2 between Directory Connector and Webex Control Hub.
+B. TCP port 443 open from Directory Connector to the internet.
+C. Active Directory with a forest functional level of 1 or higher.
+D. .NET Framework 3.4 installed on the Directory Connector server.
+E. Single sign-on between Directory Connector and Active Directory.
+
+Answer: A,B
+
+Reference: TLS 1.2 support and TCP port 443 open to the internet are required for Directory Connector to communicate securely with Webex Control Hub.
+
+Question #36 (Topic: CCNP)
+
+What is an advantage of using Cisco Webex Control Hub?
+
+A. Brings video, audio, and web communication together to meet the collaboration needs of the modern workplace.
+B. Enables the provisioning, administration, and management of Webex services and Webex Hybrid Services.
+C. Provides streamlined communication and collaboration for a hybrid workforce.
+D. Offers easy contact management, centralized administration, and centralized configuration management.
+
+Answer: B
+
+Reference: Cisco Webex Control Hub enables provisioning, administration, and management of Webex services and Webex Hybrid Services, streamlining the management of Webex resources.
+
+Question #37 (Topic: CCNP)
+
+What should be used to detect common issues on a Cisco IOS XE-based Local Gateway and generate an email?
+
+A. Real-Time Monitoring Tool
+B. SNMP
+C. Syslog
+D. Diagnostic Signatures
+
+Answer: D
+
+Reference: Diagnostic Signatures in Cisco IOS XE help identify common issues and generate alerts or emails based on detected problems, facilitating proactive management.
+
+Question #38 (Topic: CCNP)
+
+Which user group is targeted by Mobile and Remote Access services?
+
+A. Call center agents who dial out to remote customers
+B. Mobile workers in a hot desk environment at HQ who log in every morning at possibly a different desk phone
+C. Production floor users who need wireless mobility in remote areas of the factory
+D. On-the-go mobile workforce who connect to corporate phone services using their own mobile device
+
+Answer: D
+
+Reference: Mobile and Remote Access (MRA) services target the on-the-go mobile workforce who need access to corporate phone services remotely using their own mobile devices.
+
+Question #39 (Topic: CCNP)
+
+An administrator must configure the Local Route Group feature on Cisco UCM. Which step will enable this feature?
+
+A. For each device pool, configure a route group to use as a Local Route Group for that device pool.
+B. For each route list, configure a route group to use as a Local Route Group.
+C. For each route pattern, select the Local Route Group as the destination.
+D. For each route group, check the box for the Local Route Group feature.
+
+Answer: A
+
+Reference: Configuring a Local Route Group for each device pool allows calls to use local PSTN gateways, optimizing call routing based on location.
+
+Question #40 (Topic: CCNP)
+
+Refer to the exhibit. A customer reports that MTP resources are being used in the recently deployed Cisco UCM and wants no MTP resources to be used. Cisco UCM SIP trunk configuration does not have the MTP Required box checked. Which configuration change resolves the issue?
+
+A. Change Cisco UCM SIP trunk DTMF Signaling Method to "sip-kpml".
+B. Change Cisco Unified Border Element configuration to "dtmf-relay rtp-nte".
+C. Change Cisco Unified Border Element configuration to "dtmf-relay sip-notify sip-kpml".
+D. Change Cisco UCM SIP trunk DTMF Signaling Method to "sip-notify".
+
+Answer: D
+
+Reference: Dans l'exhibit, le champ de configuration "DTMF Signaling Method" est défini sur RFC 2833. Cependant, pour éviter l'utilisation de ressources MTP dans ce cas, il est recommandé de configurer le champ sur “sip-notify” sur le trunk SIP du Cisco UCM, qui permet le passage des signaux DTMF sans conversion nécessitant une ressource MTP.
+
+Question #41 (Topic: CCNP)
+
+Which Cisco UCM service parameter is enabled to disconnect a multiparty call when the call initiator hangs up?
+
+A. Block OffNet To OffNet Transfer.
+B. Drop Ad Hoc Conference.
+C. Enterprise Feature Access Code for Conference.
+D. H.225 Block Setup Destination.
+
+Answer: B
+
+Reference: Enabling the Drop Ad Hoc Conference parameter disconnects all participants when the call initiator of a multiparty call hangs up, maintaining conference control.
+
+Question #42 (Topic: CCNP)
+
+An engineer is deploying the Webex app on Microsoft Windows computers. The engineer wants to ensure that the end users do not receive pop-up dialogues when they start the application. Which two actions ensure that the end users are not prompted to accept the end-user license agreement? (Choose two.)
+
+A. Set the "HKEY_LOCAL_MACHINE\Software\WOW6432Node\CiscoCollabHost\Eula Setting" registry key to "eula_disabled".
+B. Set the "DELETEUSERDATA=1" installation argument.
+C. Set the "/quiet" installation argument.
+D. Set the "HKEY_LOCAL_MACHINE\Software\CiscoCollabHost\Eula Setting" registry key to "eula_disabled".
+E. Set the "DEFAULT_THEME=Dark" installation argument.
+
+Answer: A,C
+
+Reference: Setting the Eula Setting registry key to "eula_disabled" and using the /quiet installation argument prevents end-user license agreement prompts.
+
+Question #43 (Topic: CCNP)
+
+What are the predefined system call handlers in Cisco Unity Connection?
+
+A. Caller input, greetings, and transfer.
+B. Greetings, operator, and closed.
+C. Opening greeting, operator, and goodbye.
+D. Opening greeting, welcome, and default system.
+
+Answer: C
+
+Reference: Opening greeting, operator, and goodbye are predefined system call handlers in Cisco Unity Connection, providing standard call handling options.
+
+Question #44 (Topic: CCNP)
+
+What is a capability of a Cisco IOS XE media resource?
+
+A. It provides a voice packet optimization solution.
+B. It provides a hardware conferencing solution.
+C. It provides call forwarding capabilities.
+D. It provides redundancy for voice calls.
+
+Answer: B
+
+Reference: Cisco IOS XE media resources support hardware conferencing, allowing participants to join a single conference call for efficient communication.
+
+Question #45 (Topic: CCNP)
+
+The security department will audit an IT department to ensure that the proper guidelines are being followed. The reports of the call detail records show unauthorized access to PSTN. Which two actions should an administrator check to prevent the unauthorized use of the telephony system? (Choose two.)
+
+A. Forced authorization code is used to recognize a dialing extension and authorize an international call.
+B. Call forward settings (All/Busy/No Answer) are restricted to internal extensions in the network.
+C. For extension mobility, logged-out CSS is restricted to internal extensions and emergencies.
+D. Ensure that ad hoc conference calls are dropped if an external user is added.
+E. Add an additional firewall between the Cisco UCM server and the Expressway Core server.
+
+Answer: A,C
+
+Reference: Forced authorization codes and restricting logged-out CSS for extension mobility prevent unauthorized access and control toll fraud by limiting call permissions.
+
+Question #46 (Topic: CCNP)
+
+When designing location-based CAC, how much overprovisioning is calculated for video bandwidth?
+
+A. 20%
+B. 15%
+C. 10%
+D. 25%
+
+Answer: C
+
+Reference: When designing location-based CAC, 10% overprovisioning is calculated for video bandwidth to accommodate call fluctuations and optimize quality.
+
+Question #47 (Topic: CCNP)
+
+DRAG & DROP - Q47: Refer to the exhibit. An engineer must configure a QoS policy on a Cisco router that will reserve 80 kbps of bandwidth for traffic sent from the 10.10.10.10 source IP address to the 10.10.10.20 destination IP address in the port range 17000 to 32000. Thirty kbps of bandwidth must be reserved for any traffic that falls within the port range. As the exhibit shows, the router is already configured. Drag and drop the class map and policy map configurations from the left into the correct order on the right to configure the QoS policy.
+
+A. Voir référence pour les détails
+
+Answer: A
+
+Reference:  To configure the QoS policy as shown in the exhibit, the steps should be ordered as follows: This sequence ensures that the router reserves the required 80 kbps of bandwidth for traffic sent from the specified IP address to the defined port range, with an additional reservation of 30 kbps for default class traffic. Dans l'exhibit, les commandes de configuration montrent une politique de QoS utilisant un class-map pour spécifier le trafic à prioriser et un policy-map pour attribuer la priorité et la bande passante définies.
+
+Question #48 (Topic: CCNP)
+
+An end user at a remote site is trying to initiate an Ad Hoc conference call to an end user at the main site. The conference bridge is configured to support G.711. The remote user's phone only supports G.729. The remote end user receives an error message on the phone: "Cannot Complete Conference Call." What is the cause of the issue?
+
+A. A software conference bridge is not assigned.
+B. A MTP is missing.
+C. The transcoder resource is missing.
+D. The remote phone does not have the conference feature assigned.
+
+Answer: C
+
+Reference: A missing transcoder causes issues when conference participants use different codecs, as the system cannot convert G.729 to G.711 without a transcoder.
+
+Question #49 (Topic: CCNP)
+
+An administrator configures international calling on a Cisco UCM cluster and wants to minimize the number of route patterns that are needed. Which route pattern enables the administrator to match variable-length numbers?
+
+A. 9.011!
+B. 9.011#
+C. 9.011@
+D. 9.011*
+
+Answer: A
+
+Reference: Using 9.011! as the route pattern in Cisco UCM matches variable-length international numbers, allowing calls to various international destinations.
+
+Question #50 (Topic: CCNP)
+
+Which command enables SIP OAuth mode on a Cisco UCM publisher node?
+
+A. utils sipOAuth-mode enable
+B. utils sip-OAuth mode activate
+C. utils sip-OAuth-mode enable
+D. utils sipOAuth-mode activate
+
+Answer: A
+
+Reference: The command utils sipOAuth-mode enable on the Cisco UCM publisher enables SIP OAuth mode for secure communication.
+
+Question #51 (Topic: CCNP)
+
+A DTMF mismatch is occurring between an MGCP gateway registered FXS port and a Cisco UCM SIP trunk. Which media resource is leveraged to interwork this mismatch?
+
+A. Trusted Relay Point
+B. Annunciator
+C. MTP
+D. Conference Bridge
+
+Answer: C
+
+Reference: Media Termination Point (MTP) is leveraged to resolve DTMF mismatches between an MGCP gateway FXS port and a Cisco UCM SIP trunk. MTP can interwork different DTMF types, enabling proper signal interpretation.
+
+Question #52 (Topic: CCNP)
+
+Which settings are needed to configure the SIP route pattern in Cisco UCM?
+
+A. SIP trunk/Route list, description, and IPv4 pattern
+B. Pattern usage, IPv4 pattern, IPv6 pattern, and description
+C. Pattern usage, IPv6 pattern, and SIP trunk/Route list
+D. Pattern usage, IPv4 pattern, and SIP trunk/Route list
+
+Answer: D
+
+Reference: Configuring a SIP route pattern in Cisco UCM requires Pattern usage, an IPv4 pattern, and specifying the SIP trunk/Route list for routing calls.
+
+Question #53 (Topic: CCNP)
+
+What is an advantage of Cisco Collaboration Flex Plan licensing?
+
+A. Licenses are managed centrally in the Control Hub.
+B. Licenses are perpetual and not locked to a device.
+C. Premium technical support is included for free.
+D. Cloud and on-premises services can be mixed.
+
+Answer: D
+
+Reference: The Cisco Collaboration Flex Plan allows a mix of cloud and on-premises services, providing flexibility to use both environments based on business needs.
+
+Question #54 (Topic: CCNP)
+
+During the Cisco IP Phone registration process, the TFTP download fails. What are two reasons for this issue? (Choose two.)
+
+A. Option 150 string was not specified, or an incorrect Option 150 string was specified.
+B. The Cisco IP Phone does not know the IP address of the TFTP server.
+C. Option 100 string was not specified, or an incorrect Option 100 string was specified.
+D. The DNS server was not specified, which is needed to resolve the DHCP server IP address.
+E. The Cisco IP Phone does not know the IP address of any of the Cisco UCM Subscriber nodes.
+
+Answer: A,B
+
+Reference: TFTP configuration relies on Option 150 to direct the IP phone to the correct TFTP server, and the phone needs to know the IP of the TFTP server for successful downloads.
+
+Question #55 (Topic: CCNP)
+
+Which DHCP option must be set up for new phones to obtain the TFTP server IP address?
+
+A. option 120
+B. option 66
+C. option 6
+D. option 15
+
+Answer: B
+
+Reference: Option 66 is used in DHCP configuration to provide the TFTP server IP address to new phones for proper configuration.
+
+Question #56 (Topic: CCNP)
+
+Which type of message must an administrator configure in the SIP Trunk Security Profile for a Message Waiting Indicator light to work with a SIP integration between Cisco UCM and Cisco Unity Connection?
+
+A. Unsolicited NOTIFY
+B. 200 OK
+C. SIP Register
+D. TCP port 5060
+
+Answer: A
+
+Reference: Unsolicited NOTIFY messages in the SIP Trunk Security Profile are essential for the Message Waiting Indicator light to work correctly in SIP integrations between Cisco UCM and Unity Connection.
+
+Question #57 (Topic: CCNP)
+
+When a call is delivered to a gateway, the calling and called party number must be adapted to the PSTN service requirements of the trunk group. If a call is destined locally, the + sign and the explicit country code must be replaced with a national prefix. For the same city or region, the local area code must be replaced by a local prefix as applicable. Assuming that a Cisco UCM has a SIP trunk to a New York gateway (area code 917), which two combinations of solutions localize the calling and called party for a New York phone user? (Choose two.) \+1.917.CCCCCCC, strip pre-dot, numbering type: subscriber \+1., strip pre-dot, numbering type: national rule 1 /^\+1917/ // rule 2 /^\+1/ /+1/ translate called 1 rule 1 /^\+1917/ // rule 2 /^\+1/ /+1/ translate calling 1 \+1.917.XXXXXXX, strip pre-dot, numbering type: subscriber \+1., strip pre-dot, numbering type: national \+1.917.XXXXXXX, strip pre-dot, numbering type: subscriber \+1., strip pre-dot, numbering type: national
+
+A. Configure two calling party transformation patterns:
+B. Configure the gateway to translate called numbers and apply it to the dial peer. Combine it with a translation profile for calling numbers.
+C. Configure the gateway to translate the calling number and apply it to the dial peer. Combine it with a translation profile for called numbers.
+D. Configure two called party transformation patterns:
+E. Configure two calling party transformation patterns:
+
+Answer: C,D
+
+Reference: Configuring the gateway to translate both calling and called numbers with a translation profile on the dial peer achieves localization for New York users by adjusting area codes as needed.
+
+Question #58 (Topic: CCNP)
+
+Refer to the exhibit. An engineer is integrating Cisco UCM with Cisco Unity Connection via SIP. Which two boxes should be checked to complete the configuration of the SIP trunk security profile? (Choose two.)
+
+A. to accept replaces header
+B. to accept presence subscription
+C. to accept out-of-dialog refer
+D. to enable application-level authorization
+E. to enable digest authentication
+
+Answer: A,C
+
+Reference: Dans l'exhibit, la configuration montre le profil de sécurité du trunk SIP. Activer l'option "Accept out-of-dialog refer" permet aux messages REFER en dehors des dialogues actifs, tandis que "Accept replaces header" facilite le remplacement des informations d'en-tête lors des transferts et des redirections de sessions SIP, ce qui est souvent nécessaire pour les intégrations avec Cisco Unity Connection.
+
+Question #59 (Topic: CCNP)
+
+What is the purpose of bandwidth management when designing a Cisco collaboration solution?
+
+A. It ensures the best possible user experience.
+B. It optimizes the minimum required bandwidth.
+C. It improves monitoring and troubleshooting.
+D. It determines the least cost path between sites.
+
+Answer: A
+
+Reference: Bandwidth management in Cisco collaboration solutions is crucial to ensure the best possible user experience by controlling network resources for high-quality communications.
+
+Question #60 (Topic: CCNP)
+
+Which external DNS SRV record must be present for Mobile and Remote Access?
+
+A. _collab-edge._tcp.example.com
+B. _collab-edge._tls.example.com
+C. _cisco-uds._tls.example.com
+D. _cisco-uds._tcp.example.com
+
+Answer: A
+
+Reference: The _collab-edge._tcp.example.com SRV record is necessary for Mobile and Remote Access services to function, enabling external DNS resolution for edge services.
+
+Question #61 (Topic: CCNP)
+
+A Cisco TelePresence SX80 suddenly has issues displaying main video to a display over HDMI. Which command is used from the SX80 admin CLI to check the video output status to the monitor?
+
+A. xStatus HDMI Output
+B. xConfiguration Video Output
+C. xCommand Video Status
+D. xStatus Video Output
+
+Answer: D
+
+Reference: The xStatus Video Output command on the SX80 admin CLI shows the status of video output to HDMI-connected monitors, assisting in troubleshooting video issues.
+
+Question #62 (Topic: CCNP)
+
+What is an indicator of network congestion in VoIP communications?
+
+A. gaps in the voice due to packet loss
+B. video loss due to video frame corruption
+C. discards in the interface of routers and switches
+D. jitter increase due to variable delay
+
+Answer: A
+
+Reference: Gaps in voice due to packet loss are indicators of network congestion in VoIP communications, which affects the quality of voice transmission.
+
+Question #63 (Topic: CCNP)
+
+An engineer has a Cisco UCM cluster on version 12.5(1). The engineer registered and configured a new Cisco IP phone 8851 to Cisco UCM and assigned it to a user. If the message on Cisco UCM says "Rejected," this issue should be addressed by pressing the gear button on the phone and choosing administrator settings. What is the next step that the engineer must take to resolve the issue?
+
+A. reset device > all settings
+B. all settings > erase
+C. reset settings > all settings
+D. reset settings > reset device
+
+Answer: A
+
+Reference: To address a "Rejected" status, selecting Reset Device > All Settings on the IP phone resets the configuration, helping resolve registration issues.
+
+Question #64 (Topic: CCNP)
+
+Refer to the exhibit. A call to an international number has failed. Which action corrects this problem?
+
+A. Assign a transcoder to the MRGL of the gateway.
+B. Add the bearer-cap speech command to the voice port.
+C. Add the isdn switch-type primary-dms100 command to the serial interface.
+D. Strip the leading 011 from the called party number.
+
+Answer: D
+
+Reference: Stripping the leading 011 from the called party number aligns with the format required by many PSTN providers, enabling international calls to be successfully routed.
+
+Question #65 (Topic: CCNP)
+
+Refer to the exhibit. Which troubleshooting step must be performed to investigate the issue?
+
+A. Check the calling privileges of the line and device.
+B. Reset the destination SIP trunk in Cisco UCM.
+C. Reset the phone being called in Cisco UCM.
+D. Restart the Cisco CallManager service on all nodes.
+
+Answer: A
+
+Reference: Dans l'exhibit, le message SIP indique une réponse "404 Not Found," ce qui suggère que l'appel n'atteint pas la destination prévue. Cela pourrait être dû à des restrictions de privilèges d'appel, souvent configurées au niveau du profil CSS (Calling Search Space) de l'appareil ou de la ligne dans Cisco UCM. En vérifiant et en ajustant les privilèges d'appel, on peut résoudre ce type d'erreur et s'assurer que le périphérique a le droit de composer le numéro cible.
+
+Question #66 (Topic: CCNP)
+
+An administrator must configure several audio codecs for optimal bandwidth utilization in a large Cisco UCM solution that includes a gateway to ensure audio quality without call failures. Where must a list of codecs be configured?
+
+A. under service parameters in the Cisco UCM
+B. in the Cisco IOS router
+C. in the Cisco ISDN gateway
+D. under regions in the Cisco UCM
+
+Answer: D
+
+Reference: Configuring a list of codecs under regions in Cisco UCM allows administrators to manage audio codecs effectively for optimal bandwidth usage.
+
+Question #67 (Topic: CCNP)
+
+All calls that involve external parties must be based on a format to simplify the international multisite dial plans when globalized call routing is used. Which standard must be followed to implement normalized call routing? Calling-party number: E.164 Called-party number: E.164 Calling-party number: E.164 (localized, subscriber) Called-party number: E.164 Calling-party number: E.164 Called-party number: E.164 (localized, subscriber) Calling-party number: E.164 Called-party number: E.164
+
+A. Internal to External
+B. Internal to External (local number)
+C. External (local number) to Internal
+D. External to Internal
+
+Answer: A
+
+Reference: Using E.164 format for both the calling and called party numbers simplifies international dial plans by providing a standard format across multisite networks.
+
+Question #68 (Topic: CCNP)
+
+Refer to the exhibit. What is the result of applying these two rules to a voice translation profile for use with an ISDN T1 PRI on a Cisco Voice Gateway?
+
+A. Any zero is stripped from the numeric phone number.
+B. The leading Plus is stripped from the numeric phone number.
+C. The ISDN Type is modified to the administrator's defined value.
+D. The ISDN Plan is modified to the administrator's defined value.
+
+Answer: B
+
+Reference: Dans l'exhibit, les règles de traduction sont configurées pour modifier le numéro en enlevant les préfixes spécifiques. La première règle (^ signifie le début de la chaîne) retire tout symbole “+” en préfixe avant les numéros composés, permettant ainsi une mise en forme conforme aux normes ISDN pour l'appel sortant.
+
+Question #69 (Topic: CCNP)
+
+The IT department is deploying additional IP phones for the new branch and must simplify the process to meet the deadline. The administrator must use auto-registration to accelerate the configuration without interrupting the operation of the rest of the IP phones. Which auto-registration URL-based format must be used in the template?
+
+A. https://<callManager>/cucm-uds/private/selfProvision
+B. http://<IP Address>:8080/emapp/EMAppServlet?device=#DEVICENAME#
+C. http://myserver/myscript?name=#DEVICENAME#
+D. https://<Server-ip/name>:8443/car/
+
+Answer: A
+
+Reference: The https://<callManager>/cucm-uds/private/selfProvision URL enables auto-registration of IP phones, streamlining deployment for new branches.
+
+Question #70 (Topic: CCNP)
+
+Which Cisco UCM configuration is required for SIP MWI integrations?
+
+A. Select "Redirecting Diversion Header Delivery - Inbound" on the SIP trunk.
+B. Enable "Accept unsolicited notification" on the SIP Trunk Security Profile.
+C. Select "Redirecting Diversion Header Delivery - Outbound" on the SIP trunk.
+D. Enable "Accept presence subscription" on the SIP Trunk Security Profile.
+
+Answer: B
+
+Reference: Enabling Accept Unsolicited Notification on the SIP Trunk Security Profile is necessary for MWI integrations with Cisco Unity Connection to work properly.
+
+Question #71 (Topic: CCNP)
+
+Refer to the exhibit. A collaboration engineer adds a redundant NTP server to an existing Cisco Collaboration solution. On the Cisco UCM OS Administration page, the new NTP server shows as "Not Accessible." Which action resolves this issue?
+
+A. Configure the "reach" value as "377" for the new NTP server.
+B. Restart NTPD on the Cisco UCM server.
+C. Delete and re-add the new NTP server via the Cisco UCM command-line interface.
+D. Start the NTP service on the new NTP server.
+
+Answer: D
+
+Reference:  Dans l'exhibit, on observe que le statut de connexion de l'un des serveurs NTP supplémentaires montre "INIT." Cela indique que le service NTP n'est pas accessible ou qu'il n'est pas démarré sur ce serveur. Pour résoudre ce problème et permettre à Cisco UCM de se synchroniser correctement avec ce serveur, il est nécessaire de démarrer le service NTP sur le nouveau serveur NTP.
+
+Question #72 (Topic: CCNP)
+
+Refer to the exhibit. An engineer configured a codec preference list on a Cisco Unified Border Element. Which command is required on the dial peer to ensure that all codecs are offered during an early offer call?
+
+A. voice class codec 10
+B. voice-class codec 10
+C. voice-class codec 10 early-offer
+D. voice-class codec 10 offer-all
+
+Answer: B
+
+Reference: voice-class codec 10 is the correct command on the dial peer to ensure codec preferences are followed during early offer calls on Cisco UBE.
+
+Question #73 (Topic: CCNP)
+
+An engineer is experiencing congestion on the network for voice and wants to configure QoS. Ten percent of the Low Latency Queue is assigned to the voice to ensure a stable voice service. Where does the engineer make this configuration?
+
+A. In Cisco UCM under service parameter and the QoS section
+B. In your IOS network devices under policy map and class
+C. In Cisco UCM under Regions with bandwidth settings
+D. In the IOS network devices under class map and QoS
+
+Answer: B
+
+Reference: Configuring QoS with policy map and class commands on IOS devices provides bandwidth reservation in the Low Latency Queue for stable voice services.
+
+Question #74 (Topic: CCNP)
+
+An engineer is troubleshooting a Primary Rate Interface that fails to come up on a H.323 production voice gateway. Layer 1 and Layer 2 configurations were validated successfully. Which Cisco IOS command must be run to debug the issue with the least impact on network performance?
+
+A. debug ccsip messages
+B. debug vtsp session
+C. debug isdn q931
+D. debug all
+
+Answer: C
+
+Reference: Using debug isdn q931 provides ISDN layer 3 information to troubleshoot PRI connectivity with minimal impact on performance.
+
+Question #75 (Topic: CCNP)
+
+Refer to the exhibit. An engineer must implement toll fraud prevention on a Cisco UCM cluster. Only the SIP protocol must be allowed for connections passing through Cisco Unified Border Element. What must be configured? session protocol sipv2 allow-connections sip to sip allow-connections sip to sip session protocol sipv2
+
+A. voice service voip
+B. voice service voip
+C. dial-peer voice 100 pots
+D. dial-peer voice 100 pots
+
+Answer: B
+
+Reference: Dans l'exhibit, on observe que la configuration doit permettre uniquement les connexions SIP dans le Cisco Unified Border Element (CUBE) pour prévenir les fraudes liées aux appels. En utilisant la commande allow-connections sip to sip sous le service vocal VoIP, cela garantit que seules les connexions SIP sont autorisées, bloquant ainsi les autres protocoles. Cela contribue à limiter les risques de fraude en s'assurant que seules les connexions SIP traversent le CUBE.
+
+Question #76 (Topic: CCNP)
+
+Which field is configured to change the caller ID information on a SIP route pattern?
+
+A. Called Party Transformation Mask
+B. Route Partition
+C. Calling Party Transformation Mask
+D. Connected Line ID Presentation
+
+Answer: C
+
+Reference: The Calling Party Transformation Mask field on a SIP route pattern enables modifications to the caller ID information presented on outgoing calls.
+
+Question #77 (Topic: CCNP)
+
+Which two devices are supported by the Flexible DSCP Marking and Video Promotion feature? (Choose two.)
+
+A. pass-through MTPs
+B. H.323 trunks
+C. MGCP devices
+D. DX80
+E. SCCP devices
+
+Answer: A,C
+
+Reference: Pass-through MTPs and MGCP devices support Flexible DSCP Marking and Video Promotion, enhancing QoS by adjusting DSCP values for different media.
+
+Question #78 (Topic: CCNP)
+
+Refer to the exhibit. An engineer collects a SIP trace from a Cisco UCM server. What does the trace show?
+
+A. call being torn down
+B. call being configured to use SIP delayed offer
+C. call being configured to use SIP early offer
+D. call being put on hold
+
+Answer: A
+
+Reference: The SIP trace from Cisco UCM shows a call being torn down, with message details indicating the end of a call session.
+
+Question #79 (Topic: CCNP)
+
+Which call flow matches traffic from a Mobile and Remote Access registered endpoint to central call control?
+
+A. Endpoint > Expressway-E > Expressway-C > Cisco UCM
+B. Endpoint > Expressway-E > Cisco UCM
+C. Endpoint > Expressway-C > Cisco UCM
+D. Endpoint > Expressway-C > Expressway-E > Cisco UCM
+
+Answer: A
+
+Reference: Traffic from Mobile and Remote Access endpoints flows from the Endpoint to Expressway-E, then Expressway-C, and finally Cisco UCM, ensuring secure traversal.
+
+Question #80 (Topic: CCNP)
+
+The IP phones at a customer site do not pick an IP address from the DHCP. An engineer must temporarily disable LLDP on all ports of the switch to leave only CDP. Which two commands accomplish this task? (Choose two.)
+
+A. Switch#(config)no lldp run
+B. Switch#(config)no lldp transmit
+C. Switch#configure terminal
+D. Switch#copy running-config startup-config
+E. Switch#(config)interface GigabitEthernet1/0/1
+
+Answer: A,B
+
+Reference: no lldp run and no lldp transmit disable LLDP on switch ports, allowing only CDP for IP phone configurations.
+
+Question #81 (Topic: CCNP)
+
+Which values must be enabled to set up QoS for video conferencing on a VoIP network?
+
+A. AF41 and DSCP 34
+B. CS4 and DSCP 32
+C. CS3 and DSCP 24
+D. AF31 and DSCP 34
+
+Answer: A
+
+Reference: AF41 and DSCP 34 are the recommended values for QoS when configuring video conferencing on VoIP networks, ensuring prioritization and appropriate handling of video traffic.
+
+Question #82 (Topic: CCNP)
+
+Which action is needed to configure ReadOnly SNMPv3 on a Cisco UCM cluster?
+
+A. Define an SNMP community string with ReadOnly access privilege on the publisher node only.
+B. Define an SNMP user with ReadOnly access privilege on the publisher node only.
+C. Define an SNMP community string with ReadOnly access privilege on all nodes in the cluster.
+D. Define an SNMP user with ReadOnly access privilege and apply to all nodes in the cluster.
+
+Answer: D
+
+Reference: Configuring ReadOnly SNMPv3 requires defining an SNMP user with ReadOnly access privilege and applying it to all nodes in the Cisco UCM cluster for consistent access control.
+
+Question #83 (Topic: CCNP)
+
+An administrator executes the debug isdn q931 command while debugging a failed call. After a test call is placed, the logs return a disconnect cause code of 1. What is the cause of this problem?
+
+A. The destination number is busy.
+B. The dialed number is not assigned to an endpoint.
+C. The destination number rejects the call.
+D. The media resource is unavailable.
+
+Answer: C
+
+Reference: A disconnect cause code of 1 indicates that the destination number rejects the call, commonly due to restrictions on the receiving side.
+
+Question #84 (Topic: CCNP)
+
+A collaboration engineer configures Global Dial Plan Replication for multiple Cisco UCM clusters. The local cluster acts as the hub cluster, and the remaining clusters act as spoke clusters. Which service must the engineer configure on the local cluster?
+
+A. Location Conveyance on intercluster SIP trunks
+B. Intercluster Lookup Service
+C. Mobility Cross Cluster
+D. Intra-Cluster Communication Signaling
+
+Answer: B
+
+Reference: For Global Dial Plan Replication, the Intercluster Lookup Service must be configured on the hub cluster to allow communication and number resolution across clusters.
+
+Question #85 (Topic: CCNP)
+
+An engineer must configure a new Cisco UCM translation pattern to convert 915555555555 into 1665. Which translation pattern must be used? Called-party transformation discard digits: PreDot Called-party transformation prefix digits: 166 Called-party transformation discard digits: PreDot Calling-party transformation mask: 1665 Called-party transformation discard digits: PreAt Calling-party transformation prefix digits: 1665 Called-party transformation discard digits: None Calling-party transformation prefix digits: 5
+
+A. Translation pattern: 9155555555.5
+B. Translation pattern: 915555555.55
+C. Translation pattern: 9155555555555
+D. Translation pattern: 915555555.555
+
+Answer: A
+
+Reference: A translation pattern of 9155555555.5 with a PreDot discard and a 166 prefix converts the number to the desired format of 1665.
+
+Question #86 (Topic: CCNP)
+
+SIP proxies have operations defined in RFC 3261 and supporting extensions. Though no IETF RFC completely defines how SBCs must function, SBCs evolved over the years. Which two operations demonstrate the high-level differences between SBCs and SIP proxies? (Choose two.)
+
+A. SBCs are capable of interworking completely different protocols to set up, modify, and tear down communication sessions. It includes SIP, H.323, and MGCP protocols.
+B. Stateful proxies are context-aware and can terminate communication sessions by themselves.
+C. SIP proxies are SDP-aware and can change the SDP bodies.
+D. SBCs can modify headers such as To, From, Contact, and Call-ID. It can introduce new headers into the SIP message.
+E. SIP proxies add a Via header and optionally a Record-Route header, and the rest of the headers are left untouched.
+
+Answer: A,D
+
+Reference: SBCs can perform protocol interworking and modify headers like To, From, and Call-ID, differentiating them from standard SIP proxies, which typically do not alter headers.
+
+Question #87 (Topic: CCNP)
+
+What is a capability of a Cisco Unity Connection system call handler?
+
+A. Provide access to a corporate directory that callers can use to reach Cisco Unity Connection users that have mailboxes.
+B. Collect information from callers by playing prerecorded questions and then recording the answers.
+C. Control transferred outgoing calls that can be dialed from the Cisco Unity Connection system.
+D. Answer calls, greet callers with Interactive Voice Response options to route calls, and take messages.
+
+Answer: D
+
+Reference: Cisco Unity Connection system call handlers provide call answering, greeting, IVR options, and message-taking capabilities, enhancing user interaction.
+
+Question #88 (Topic: CCNP)
+
+A network administrator deleted a user from the LDAP directory of a company. The end user shows as Inactive LDAP Synchronized User in Cisco UCM. Which step is next to remove this user from Cisco UCM?
+
+A. Restart the DirSync service after the user is deleted from LDAP directory.
+B. Wait 24 hours for the garbage collector to remove the user.
+C. Delete the user directly from Cisco UCM.
+D. Execute a manual sync to refresh the local database and delete the end user.
+
+Answer: D
+
+Reference: Executing a manual sync in Cisco UCM after LDAP deletion ensures that Inactive LDAP Synchronized Users are removed promptly from the local database.
+
+Question #89 (Topic: CCNP)
+
+An engineer troubleshoots an outbound call failure on an ISDN-PRI circuit. The engineer is suspecting the error "Incompatible Destination." Which debugs or commands are run in the voice gateway to troubleshoot the issue? debug voip ccapi inout show isdn status show controller t1 term mon
+
+A. debug isdn q921
+B. debug isdn q931
+C. debug voip ccapi inout
+D. debug isdn q921
+
+Answer: B
+
+Reference: The debug isdn q931 and show isdn status commands help diagnose ISDN call failures, especially for incompatibility issues at the destination.
+
+Question #90 (Topic: CCNP)
+
+How does an administrator change the DNS settings on Cisco UCM?
+
+A. Go to Network > IP > Cisco Serviceability and change the DNS settings.
+B. Find the DNS setting in the system parameter settings in the Network section.
+C. Go to System > Network > DNS settings.
+D. Open an SSH session to each node in the Cisco UCM cluster and change the DNS setting using CLI.
+
+Answer: D
+
+Reference: To change DNS settings on Cisco UCM, open an SSH session to each node and modify the DNS configuration via the CLI.
+
+Question #91 (Topic: CCNP)
+
+An administrator configures Cisco UCM to use UDP for SIP signaling and finds that an endpoint cannot make calls. Which action resolves this issue?
+
+A. Change the phone security profile.
+B. Change the common phone profile.
+C. Change the SIP dial rules.
+D. Change the SIP profile.
+
+Answer: A
+
+Reference: Changing the phone security profile to support UDP for SIP signaling can resolve call issues caused by security mismatches.
+
+Question #92 (Topic: CCNP)
+
+Refer to the exhibit. An administrator is asked to allow new phones to use self-provisioning Interactive Voice Response. Which change to the Universal Device Template implements this feature?
+
+A. Configure Secure Information URL to info URL.
+B. Configure the Directory URL to a valid directory.
+C. Configure Idle URL with default.
+D. Configure Authentication Server URL to the authentication server.
+
+Answer: D
+
+Reference:  Dans l'exhibit, le champ "Authentication Server" est la configuration nécessaire pour activer la fonctionnalité d'auto-approvisionnement (self-provisioning) Interactive Voice Response sur les nouveaux téléphones. En configurant l'URL du serveur d'authentification, on permet aux téléphones de se connecter et de s'authentifier pour utiliser cette fonction d'auto-approvisionnement.
+
+Question #93 (Topic: CCNP)
+
+Refer to the exhibit. An engineer configured NTP on Cisco UCM and runs the utils ntp status command from Cisco UCM CLI and receives an error message. How is this issue mitigated and fixed?
+
+A. Configure the NTP server to answer requests on port 443.
+B. Ensure that Cisco UCM can communicate with the NTP server on port 53 and have a Windows NTP server configured with NTPv3.
+C. Use an external NTP server and allow communication on port 53.
+D. Ensure that Cisco UCM can communicate with the NTP server on port 123 and have a Linux NTP server configured with NTPv4.
+
+Answer: D
+
+Reference: Cisco UCM requires communication with the NTP server on port 123 and should use a compatible Linux NTP server with NTPv4.
+
+Question #94 (Topic: CCNP)
+
+Cisco UCM delays routing of a call during digit analysis with an overlapping dial plan. How long is the default wait time?
+
+A. 5 seconds
+B. 10 seconds
+C. 15 seconds
+D. 20 seconds
+
+Answer: B
+
+Reference: The default wait time for digit analysis in Cisco UCM with an overlapping dial plan is 10 seconds.
+
+Question #95 (Topic: CCNP)
+
+Refer to the exhibit. An engineer must provide a list of codecs based on the media attribute of an SDP body snippet. Which codecs are included in the media attribute ordered by priority?
+
+A. G.711ulaw, G.711alaw, G.722, and G.729
+B. G.722, G.711alaw, G.729, and G.711ulaw
+C. G.711alaw, G.711ulaw, G.729, and G.722
+D. G.711ulaw, G.722, G.711alaw, and G.729
+
+Answer: D
+
+Reference:  Dans l'exhibit, la ligne m=audio 50024 RTP/AVP 0 8 9 18 de l'attribut SDP indique une liste de codecs ordonnés par priorité en utilisant leurs identifiants numériques RTP/AVP. Ces identifiants correspondent aux codecs suivants : 0 : G.711ulaw 8 : G.711alaw 9 : G.722 18 : G.729 L'ordre de priorité est donc : G.711ulaw, G.722, G.711alaw, et G.729.
+
+Question #96 (Topic: CCNP)
+
+Refer to the exhibit. Endpoint A calls endpoint B. What is the only audio codec that is used for the call?
+
+A. G7221/16000
+B. PCMA/8000
+C. G722/8000
+D. Telephone-event/8000
+
+Answer: A
+
+Reference: Dans l'exhibit, les codecs audio annoncés par Endpoint A et Endpoint B incluent plusieurs options, mais le codec G7221/16000 est commun aux deux. Ce codec est spécifié avec un rtpmap de 105 et une fréquence d'échantillonnage de 16000 Hz, ce qui indique qu'il est prioritaire et compatible pour l'appel entre les deux endpoints.
+
+Question #97 (Topic: CCNP)
+
+Refer to the exhibit. An engineer must configure DHCP service on the Cisco UCM. In which field must the engineer configure the server IP to provide the configuration files to the endpoints?
+
+A. Bootstrap Server IPv4 Address
+B. Primary Start IPv4 Address
+C. Primary TFTP Server IPv4 Address (Option 150)
+D. Primary Router IPV4 Address
+
+Answer: C
+
+Reference: In Cisco UCM, the Primary TFTP Server IPv4 Address (Option 150) is configured to provide endpoint configuration files.
+
+Question #98 (Topic: CCNP)
+
+What are two QoS requirements for VoIP traffic? (Choose two.)
+
+A. Voice traffic must be marked to DSCP EF.
+B. Voice traffic must be marked to DSCP AF41.
+C. One-way latency must be no more than 200 ms.
+D. Average one-way jitter is greater than 50 ms.
+E. Loss must be no more than 1 percent.
+
+Answer: A,E
+
+Reference: For VoIP, voice traffic must be marked to DSCP EF with a loss rate of no more than 1% to maintain call quality.
+
+Question #99 (Topic: CCNP)
+
+An administrator has been asked to implement toll fraud prevention in Cisco UCM. Which configuration is used to begin this process?
+
+A. Cisco Unified Mobility
+B. Cisco UCM class of service
+C. Cisco Unified Real-Time Monitoring Tool
+D. Cisco UCM Access Control Group restrictions
+
+Answer: B
+
+Reference: Configuring class of service in Cisco UCM helps implement toll fraud prevention by limiting call permissions.
+
+Question #100 (Topic: CCNP)
+
+Which type of input is required when configuring a third-party SIP phone?
+
+A. manufacturer
+B. serial number
+C. authorization code
+D. digest user
+
+Answer: D
+
+Reference: When configuring a third-party SIP phone, a digest user input is required for authentication and secure communication.
+
+Question #101 (Topic: CCNP)
+
+Which Webex Control Hub feature allows customers to manage on-premises Cisco UCM deployments from the cloud?
+
+A. Enterprise Content Management
+B. Cloud-Connected UC
+C. Automatic License Assignment
+D. Help Desk
+
+Answer: B
+
+Reference: The Cloud-Connected UC feature in Webex Control Hub allows customers to manage on-premises Cisco UCM deployments from the cloud.
+
+Question #102 (Topic: CCNP)
+
+In which location does an administrator look to determine which subscriber the phone registers to if it loses registration with the current Cisco UCM subscriber?
+
+A. on Cisco UCM Administration Page Device > Phone > Phone Configuration Page
+B. on Cisco UCM Administration Page, System > Device Pool > Cisco UCM Group
+C. on Cisco UCM Administration Page, Server > Cisco UCM
+D. on Cisco UCM Administration Page, System > Enterprise Parameters
+
+Answer: B
+
+Reference: To determine which subscriber the phone registers to if it loses its current registration, go to System > Device Pool > Cisco UCM Group on Cisco UCM.
+
+Question #103 (Topic: CCNP)
+
+Cisco Prime Collaboration Manager is using Cisco Discovery Protocol to discover devices in an automated setup. What must be used to get alerts and faults via traps from the devices at regular polling intervals?
+
+A. CDP
+B. SNMP
+C. XML
+D. HTTPS
+
+Answer: B
+
+Reference: SNMP is used to receive alerts and faults from devices at regular polling intervals when using Cisco Prime Collaboration Manager.
+
